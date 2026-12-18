@@ -1,0 +1,225 @@
+{
+  "case": "18_real_essay_tsvetaeva",
+  "rep": 2,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 6.6,
+  "variant": "main",
+  "prompt_sha": "d85c1e36",
+  "metrics": {
+    "node_recall": 0.7142857142857143,
+    "node_precision": 1.0,
+    "kind_accuracy": 1.0,
+    "evidence_type_accuracy": null,
+    "evidence_type_pairs": 0,
+    "edge_precision": 1.0,
+    "edge_recall": 0.6666666666666666,
+    "edge_f1": 0.8,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 0,
+    "model_nodes": 5,
+    "ref_nodes": 7,
+    "score_model": 32,
+    "score_ref": 33
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": "n3",
+    "n4": "n4",
+    "n5": "n6"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Тема России занимает центральное место в поэзии Цветаевой; родина — символ с богатой историей и культурой",
+        "evidence_type": null,
+        "source_quote": "Тема России занимает центральное место в поэзии Марины Цветаевой"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "В ранних стихах Цветаева воспевает красоту русской природы: степи, леса, реки",
+        "evidence_type": null,
+        "source_quote": "В ранних стихах Цветаева воспевает красоту русской природы"
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Природа наделена духовным смыслом и связана с благополучием народа",
+        "evidence_type": null,
+        "source_quote": "Она наделяет природу эмоциональным и духовным смыслом, связывая ее с благополучием народа"
+      },
+      {
+        "id": "n4",
+        "kind": "claim",
+        "text": "Россия в стихах — страдающая и могущественная мать, с которой Цветаева себя отождествляет",
+        "evidence_type": null,
+        "source_quote": "представляясь в виде страдающей и могущественной матери. Цветаева отождествляет себя с этим образом"
+      },
+      {
+        "id": "n5",
+        "kind": "claim",
+        "text": "Стихи о России выразительны и эмоциональны, с метафорами и аллегориями",
+        "evidence_type": null,
+        "source_quote": "Стихи Цветаевой о России отличаются выразительностью и эмоциональностью"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "supports"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Тема России занимает центральное место в поэзии Цветаевой; родина — символ с богатой историей и культурой",
+        "evidence_type": null,
+        "source_quote": "Тема России занимает центральное место в поэзии Марины Цветаевой"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "В ранних стихах Цветаева воспевает красоту русской природы: степи, леса, реки",
+        "evidence_type": null,
+        "source_quote": "В ранних стихах Цветаева воспевает красоту русской природы"
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Природа наделена духовным смыслом и связана с благополучием народа",
+        "evidence_type": null,
+        "source_quote": "Она наделяет природу эмоциональным и духовным смыслом, связывая ее с благополучием народа"
+      },
+      {
+        "id": "n4",
+        "kind": "claim",
+        "text": "Россия в стихах — страдающая и могущественная мать, с которой Цветаева себя отождествляет",
+        "evidence_type": null,
+        "source_quote": "представляясь в виде страдающей и могущественной матери. Цветаева отождествляет себя с этим образом"
+      },
+      {
+        "id": "n5",
+        "kind": "claim",
+        "text": "Стихи о России выразительны и эмоциональны, с метафорами и аллегориями",
+        "evidence_type": null,
+        "source_quote": "Стихи Цветаевой о России отличаются выразительностью и эмоциональностью"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "supports"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0008152000000000001,
+    "judge": 0.005578
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2317,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2317,
+          "model": null,
+          "output_tokens": 1167,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 1167,
+      "output_tokens_details": {
+        "thinking_tokens": 621
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2234,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2234,
+          "model": null,
+          "output_tokens": 111,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 111,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

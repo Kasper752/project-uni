@@ -1,0 +1,23 @@
+{
+  "case_id": "17_real_essay_nature",
+  "status": "approved",
+  "source": "real (school essay)",
+  "notes": "Школьное сочинение. Тезис — итоговый вывод; определение в начале — довод под ним. Два литературных примера противопоставлены друг другу, но ОБА поддерживают позицию автора: «Хвостик» — не возражение. Возражений нет.",
+  "nodes": [
+    {"id": "n1", "kind": "thesis", "text": "Быть в гармонии с природой — значит быть чуточку экологичнее и бережливее", "evidence_type": null, "source_quote": "это быть чуточку экологичнее и бережливее"},
+    {"id": "n2", "kind": "claim", "text": "Гармония с природой — не шуметь, не обижать животных, не ломать их домики и главное не оставлять мусор", "evidence_type": null, "source_quote": "самое главное не оставлять за собой мусор"},
+    {"id": "n3", "kind": "claim", "text": "Люди в наше время не соблюдают эти правила: шумят и мусорят", "evidence_type": null, "source_quote": "люди в наше время не соблюдают эти правила"},
+    {"id": "n4", "kind": "evidence", "text": "В «Хвостике» Астафьева люди сделали полуостров местом отдыха и равнодушно оставляют там мусор", "evidence_type": "example", "source_quote": "Это произведение о равнодушном поведении людей к природе", "alt_evidence_types": ["expert", "analogy"]},
+    {"id": "n5", "kind": "evidence", "text": "Финал «Хвостика»: из жестяной банки торчит хвостик суслика", "evidence_type": "example", "source_quote": "торчит хвостик маленького суслика", "optional": true, "alt_evidence_types": ["expert", "analogy"]},
+    {"id": "n6", "kind": "evidence", "text": "В рассказе Габбовой ребята в походах убирали за собой и были в гармонии с природой", "evidence_type": "example", "source_quote": "ребята все за собой убирали", "alt_evidence_types": ["expert", "analogy"]},
+    {"id": "n7", "kind": "claim", "text": "Если все будут мусорить, красота не сохранится для будущих поколений", "evidence_type": null, "source_quote": "эта красота не останется для будущих поколений"}
+  ],
+  "edges": [
+    {"source": "n2", "target": "n1", "kind": "supports"},
+    {"source": "n3", "target": "n1", "kind": "supports", "alt_targets": ["n2"]},
+    {"source": "n4", "target": "n3", "kind": "supports", "alt_targets": ["n1", "n2"]},
+    {"source": "n5", "target": "n4", "kind": "supports", "optional": true, "alt_targets": ["n3"]},
+    {"source": "n6", "target": "n2", "kind": "supports", "alt_targets": ["n1"]},
+    {"source": "n7", "target": "n1", "kind": "supports"}
+  ]
+}

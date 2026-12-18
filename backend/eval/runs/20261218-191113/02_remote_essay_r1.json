@@ -1,0 +1,225 @@
+{
+  "case": "02_remote_essay",
+  "rep": 1,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 10.2,
+  "variant": "main",
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 1.0,
+    "kind_accuracy": 1.0,
+    "evidence_type_accuracy": 0.5,
+    "evidence_type_pairs": 2,
+    "edge_precision": 1.0,
+    "edge_recall": 1.0,
+    "edge_f1": 1.0,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 0,
+    "model_nodes": 5,
+    "ref_nodes": 5,
+    "score_model": 88,
+    "score_ref": 91
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": "n3",
+    "n4": "n4",
+    "n5": "n5"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Полный возврат в офис — ошибка, разумнее закрепить гибридный формат",
+        "evidence_type": null,
+        "source_quote": "Поэтому я считаю, что полный возврат в офис — ошибка, разумнее закрепить гибридный формат."
+      },
+      {
+        "id": "n2",
+        "kind": "counter",
+        "text": "В офисе люди быстрее решают вопросы и лучше учатся у старших коллег",
+        "evidence_type": null,
+        "source_quote": "в офисе люди быстрее решают вопросы и лучше учатся у старших коллег"
+      },
+      {
+        "id": "n3",
+        "kind": "evidence",
+        "text": "При гибридном графике производительность не падает, увольнений на треть меньше (Блум, 2022)",
+        "evidence_type": "data",
+        "source_quote": "производительность не падает, а увольнений становится на треть меньше"
+      },
+      {
+        "id": "n4",
+        "kind": "evidence",
+        "text": "Удалёнка экономит в среднем 70 минут в день на дороге (опрос отдела, 40 человек)",
+        "evidence_type": "anecdote",
+        "source_quote": "удалёнка экономит в среднем 70 минут в день на дороге (по опросу нашего отдела, 40 человек)"
+      },
+      {
+        "id": "n5",
+        "kind": "rebuttal",
+        "text": "Дни в офисе раз в неделю для команды и наставник у каждого джуна решают проблему обучения",
+        "evidence_type": null,
+        "source_quote": "дни в офисе для команды раз в неделю и наставник у каждого джуна"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n5",
+        "target": "n2",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Полный возврат в офис — ошибка, разумнее закрепить гибридный формат",
+        "evidence_type": null,
+        "source_quote": "Поэтому я считаю, что полный возврат в офис — ошибка, разумнее закрепить гибридный формат."
+      },
+      {
+        "id": "n2",
+        "kind": "counter",
+        "text": "В офисе люди быстрее решают вопросы и лучше учатся у старших коллег",
+        "evidence_type": null,
+        "source_quote": "в офисе люди быстрее решают вопросы и лучше учатся у старших коллег"
+      },
+      {
+        "id": "n3",
+        "kind": "evidence",
+        "text": "При гибридном графике производительность не падает, увольнений на треть меньше (Блум, 2022)",
+        "evidence_type": "data",
+        "source_quote": "производительность не падает, а увольнений становится на треть меньше"
+      },
+      {
+        "id": "n4",
+        "kind": "evidence",
+        "text": "Удалёнка экономит в среднем 70 минут в день на дороге (опрос отдела, 40 человек)",
+        "evidence_type": "anecdote",
+        "source_quote": "удалёнка экономит в среднем 70 минут в день на дороге (по опросу нашего отдела, 40 человек)"
+      },
+      {
+        "id": "n5",
+        "kind": "rebuttal",
+        "text": "Дни в офисе раз в неделю для команды и наставник у каждого джуна решают проблему обучения",
+        "evidence_type": null,
+        "source_quote": "дни в офисе для команды раз в неделю и наставник у каждого джуна"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n5",
+        "target": "n2",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0012564000000000002,
+    "judge": 0.00499
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1874,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1874,
+          "model": null,
+          "output_tokens": 2138,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 2138,
+      "output_tokens_details": {
+        "thinking_tokens": 1523
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1940,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1940,
+          "model": null,
+          "output_tokens": 111,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 111,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "prompt_sha": "f707979e"
+}

@@ -1,0 +1,100 @@
+{
+  "case_id": "13_voice_car",
+  "status": "approved",
+  "notes": "«Все знают» про 20% — claim без проверяемого источника (допустимо evidence/data). Проверка на сервисе — часть тезиса, отдельный узел необязателен.",
+  "nodes": [
+    {
+      "id": "n1",
+      "kind": "thesis",
+      "text": "Брать подержанную машину с проверкой на сервисе перед покупкой",
+      "evidence_type": null,
+      "source_quote": "склоняюсь всё-таки к подержанной"
+    },
+    {
+      "id": "n2",
+      "kind": "counter",
+      "text": "Новая — это гарантия на три года и понятная история",
+      "evidence_type": null,
+      "source_quote": "новая это гарантия три года"
+    },
+    {
+      "id": "n3",
+      "kind": "evidence",
+      "text": "По объявлениям подержанная в этом классе примерно на 7 тысяч дешевле",
+      "evidence_type": "data",
+      "source_quote": "тысяч на семь дешевле в нашем классе",
+      "alt_kinds": [
+        "claim"
+      ],
+      "alt_evidence_types": [
+        "anecdote",
+        "example"
+      ]
+    },
+    {
+      "id": "n4",
+      "kind": "claim",
+      "text": "Новая теряет около 20% цены в первый год",
+      "evidence_type": null,
+      "source_quote": "новая теряет процентов двадцать в первый год",
+      "alt_kinds": [
+        "evidence"
+      ],
+      "alt_evidence_types": [
+        "data"
+      ]
+    },
+    {
+      "id": "n5",
+      "kind": "counter",
+      "text": "Ремонт подержанной может съесть экономию: у брата за год ушло почти столько же",
+      "evidence_type": null,
+      "source_quote": "на ремонт за год спустил почти как разница в цене",
+      "alt_kinds": [
+        "evidence"
+      ],
+      "alt_evidence_types": [
+        "anecdote"
+      ]
+    },
+    {
+      "id": "n6",
+      "kind": "rebuttal",
+      "text": "Проверить машину на сервисе перед покупкой",
+      "evidence_type": null,
+      "source_quote": "с проверкой на сервисе перед покупкой",
+      "optional": true
+    }
+  ],
+  "edges": [
+    {
+      "source": "n2",
+      "target": "n1",
+      "kind": "attacks"
+    },
+    {
+      "source": "n3",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n4",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n5",
+      "target": "n3",
+      "kind": "attacks",
+      "alt_targets": [
+        "n1"
+      ]
+    },
+    {
+      "source": "n6",
+      "target": "n5",
+      "kind": "attacks",
+      "optional": true
+    }
+  ]
+}

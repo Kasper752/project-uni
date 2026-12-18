@@ -1,0 +1,82 @@
+{
+  "case_id": "15_homework_concession",
+  "status": "approved",
+  "notes": "n2 — уступка автору статьи: работает против тезиса, поэтому counter (с источником-экспертом). Допустимо evidence/expert.",
+  "nodes": [
+    {
+      "id": "n1",
+      "kind": "thesis",
+      "text": "Домашку не отменять, а ограничить по времени и запретить задания, требующие помощи взрослых",
+      "evidence_type": null,
+      "source_quote": "не отменять, а ограничить по времени"
+    },
+    {
+      "id": "n2",
+      "kind": "counter",
+      "text": "По обзорам исследований (Купер, 2006), в младших классах домашка почти не влияет на оценки",
+      "evidence_type": "expert",
+      "source_quote": "домашка почти не влияет на оценки",
+      "alt_kinds": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "n3",
+      "kind": "claim",
+      "text": "Короткие задания на 15–20 минут приучают к самостоятельной работе, нужной в средней школе",
+      "evidence_type": null,
+      "source_quote": "приучают ребёнка к самостоятельной работе"
+    },
+    {
+      "id": "n4",
+      "kind": "counter",
+      "text": "Домашка — нагрузка на родителей",
+      "evidence_type": null,
+      "source_quote": "домашка — это нагрузка на родителей"
+    },
+    {
+      "id": "n5",
+      "kind": "rebuttal",
+      "text": "Нагрузку дают проекты, непосильные ребёнку: запретить их, а не всю домашку",
+      "evidence_type": null,
+      "source_quote": "надо запретить такие проекты, а не всю домашку"
+    },
+    {
+      "id": "n6",
+      "kind": "evidence",
+      "text": "Во втором классе «семейные проекты» дочери по сути делали родители",
+      "evidence_type": "anecdote",
+      "source_quote": "по сути их делали мы с мужем"
+    }
+  ],
+  "edges": [
+    {
+      "source": "n2",
+      "target": "n1",
+      "kind": "attacks"
+    },
+    {
+      "source": "n3",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n4",
+      "target": "n1",
+      "kind": "attacks"
+    },
+    {
+      "source": "n5",
+      "target": "n4",
+      "kind": "attacks"
+    },
+    {
+      "source": "n6",
+      "target": "n5",
+      "kind": "supports",
+      "alt_targets": [
+        "n4"
+      ]
+    }
+  ]
+}

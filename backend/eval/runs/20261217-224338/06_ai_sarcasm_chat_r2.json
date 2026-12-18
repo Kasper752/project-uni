@@ -1,0 +1,196 @@
+{
+  "case": "06_ai_sarcasm_chat",
+  "rep": 2,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 13.7,
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 0.75,
+    "kind_accuracy": 0.16666666666666666,
+    "evidence_type_accuracy": 0.0,
+    "evidence_type_pairs": 1,
+    "edge_precision": 0.6666666666666666,
+    "edge_recall": 0.8,
+    "edge_f1": 0.7272727272727272,
+    "quote_verbatim": 0.875,
+    "one_thesis": true,
+    "invented_evidence": 0,
+    "model_nodes": 8,
+    "ref_nodes": 6,
+    "score_model": 61,
+    "score_ref": 20
+  },
+  "matching": {
+    "n1": null,
+    "n2": "n1",
+    "n3": "n2",
+    "n4": "n3",
+    "n5": "n4",
+    "n6": "n5",
+    "n7": "n6",
+    "n8": null
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Программирование стоит учить, даже если есть ИИ",
+        "evidence_type": null,
+        "source_quote": null
+      },
+      {
+        "id": "n2",
+        "kind": "counter",
+        "text": "Учить код незачем, через пару лет ИИ будет писать всё сам",
+        "evidence_type": null,
+        "source_quote": "зачем вообще учить код, через пару лет ИИ будет писать всё сам"
+      },
+      {
+        "id": "n3",
+        "kind": "rebuttal",
+        "text": "Калькулятор не отменил математиков, значит ИИ не отменит программистов",
+        "evidence_type": null,
+        "source_quote": "калькулятор тоже должен был отменить математиков, и где они все? правильно, работают"
+      },
+      {
+        "id": "n4",
+        "kind": "counter",
+        "text": "Калькулятор не умеет решать задачи, а ИИ решает олимпиадные задачи",
+        "evidence_type": null,
+        "source_quote": "калькулятор не умеет решать задачи, а ИИ уже решает олимпиадки"
+      },
+      {
+        "id": "n5",
+        "kind": "claim",
+        "text": "Без знаний не видно ошибку в решении ИИ, кто-то должен проверять",
+        "evidence_type": null,
+        "source_quote": "без знаний ты даже ошибку не увидишь"
+      },
+      {
+        "id": "n6",
+        "kind": "counter",
+        "text": "Проверять решение — не то же самое, что писать код",
+        "evidence_type": null,
+        "source_quote": "ну ок, проверять — это не то же самое, что писать"
+      },
+      {
+        "id": "n7",
+        "kind": "evidence",
+        "text": "На практике весь день искали баг, который ИИ аккуратно вписал в код",
+        "evidence_type": null,
+        "source_quote": "на прошлой практике мы весь день искали баг, который ИИ аккуратно вписал в код"
+      },
+      {
+        "id": "n8",
+        "kind": "rebuttal",
+        "text": "Со знанием основ баг нашли бы за час, значит проверка требует знаний",
+        "evidence_type": null,
+        "source_quote": "Знала бы основы — нашла бы за час"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n3",
+        "target": "n2",
+        "kind": "attacks"
+      },
+      {
+        "source": "n4",
+        "target": "n3",
+        "kind": "attacks"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n5",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n5",
+        "kind": "supports"
+      },
+      {
+        "source": "n8",
+        "target": "n6",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0013643,
+    "judge": 0.005824
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1858,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1858,
+          "model": null,
+          "output_tokens": 2357,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 2357,
+      "output_tokens_details": {
+        "thinking_tokens": 1610
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2087,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2087,
+          "model": null,
+          "output_tokens": 165,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 165,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

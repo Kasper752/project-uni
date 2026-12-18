@@ -1,0 +1,112 @@
+{
+  "case_id": "07_gap_year_notes",
+  "status": "approved",
+  "notes": "Тезис не сформулирован, только «академ?»; последняя строка ведёт к «брать». n6 и n7 — ответы на возражения.",
+  "nodes": [
+    {
+      "id": "n1",
+      "kind": "thesis",
+      "text": "Взять академический отпуск",
+      "evidence_type": null,
+      "source_quote": "академ?"
+    },
+    {
+      "id": "n2",
+      "kind": "claim",
+      "text": "Выгорела к концу второго курса, на парах не соображаю",
+      "evidence_type": null,
+      "source_quote": "выгорела к концу второго курса"
+    },
+    {
+      "id": "n3",
+      "kind": "counter",
+      "text": "Потеряю стипендию до следующей сессии",
+      "evidence_type": null,
+      "source_quote": "стипендию потеряю"
+    },
+    {
+      "id": "n4",
+      "kind": "evidence",
+      "text": "Оля брала академ и вернулась совсем другим человеком",
+      "evidence_type": "anecdote",
+      "source_quote": "Оля брала академ"
+    },
+    {
+      "id": "n5",
+      "kind": "counter",
+      "text": "Мама против: боится, что не вернусь",
+      "evidence_type": null,
+      "source_quote": "мама против, боится что не вернусь"
+    },
+    {
+      "id": "n6",
+      "kind": "rebuttal",
+      "text": "По словам деканата, из академа возвращаются примерно 8 из 10",
+      "evidence_type": "data",
+      "source_quote": "возвращаются примерно 8 из 10",
+      "alt_kinds": [
+        "evidence"
+      ],
+      "alt_evidence_types": [
+        "expert"
+      ]
+    },
+    {
+      "id": "n7",
+      "kind": "rebuttal",
+      "text": "Можно полгода поработать и накопить",
+      "evidence_type": null,
+      "source_quote": "можно поработать полгода, накопить",
+      "alt_kinds": [
+        "claim"
+      ]
+    },
+    {
+      "id": "n8",
+      "kind": "evidence",
+      "text": "Если тянуть до лета, завалю половину экзаменов — зимой уже так было",
+      "evidence_type": "anecdote",
+      "source_quote": "уже так было зимой",
+      "alt_kinds": [
+        "claim"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "n2",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n3",
+      "target": "n1",
+      "kind": "attacks"
+    },
+    {
+      "source": "n4",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n5",
+      "target": "n1",
+      "kind": "attacks"
+    },
+    {
+      "source": "n6",
+      "target": "n5",
+      "kind": "attacks"
+    },
+    {
+      "source": "n7",
+      "target": "n3",
+      "kind": "attacks"
+    },
+    {
+      "source": "n8",
+      "target": "n1",
+      "kind": "supports"
+    }
+  ]
+}

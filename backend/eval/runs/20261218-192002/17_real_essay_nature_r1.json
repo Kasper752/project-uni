@@ -1,0 +1,265 @@
+{
+  "case": "17_real_essay_nature",
+  "rep": 1,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 13.9,
+  "variant": "main",
+  "prompt_sha": "d85c1e36",
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 0.8571428571428571,
+    "kind_accuracy": 1.0,
+    "evidence_type_accuracy": 1.0,
+    "evidence_type_pairs": 2,
+    "edge_precision": 0.6,
+    "edge_recall": 0.6,
+    "edge_f1": 0.6,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 0,
+    "model_nodes": 7,
+    "ref_nodes": 6,
+    "score_model": 15,
+    "score_ref": 80
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": "n3",
+    "n4": "n4",
+    "n5": null,
+    "n6": "n6",
+    "n7": "n7"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Быть в гармонии с природой — быть чуточку экологичнее и бережливее",
+        "evidence_type": null,
+        "source_quote": "быть чуточку экологичнее и бережливее"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Гармония с природой — не шуметь, не обижать животных, не ломать их домики, главное не оставлять мусор",
+        "evidence_type": null,
+        "source_quote": "быть в гармонии с природой это не шуметь, не обижать животных и не ломать их домики, а самое главное не оставлять за собой мусор"
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Люди сейчас не соблюдают эти правила: шумят и оставляют за собой мусор",
+        "evidence_type": null,
+        "source_quote": "А люди в наше время не соблюдают эти правила, шумят и оставляют за собой мусор"
+      },
+      {
+        "id": "n4",
+        "kind": "evidence",
+        "text": "Астафьев «Хвостик»: равнодушие людей к природе, Овсянский полуостров после ГЭС стал местом отдыха и мусора",
+        "evidence_type": "example",
+        "source_quote": "Так про это писал Виктор Астафьев в своем произведении «Хвостик»"
+      },
+      {
+        "id": "n5",
+        "kind": "counter",
+        "text": "Рассказ Габбовой «Не пускайте рыжую на озеро» показывает обратное: ребята были в гармонии с природой",
+        "evidence_type": null,
+        "source_quote": "рассказ Елены Габбовой «Не пускайте рыжую на озеро» как раз говорит об обратном"
+      },
+      {
+        "id": "n6",
+        "kind": "evidence",
+        "text": "Ребята ходили в походы, пели у костра, рыбачили и всё убирали за собой",
+        "evidence_type": "example",
+        "source_quote": "там ребята ежегодно ходили в походы, наслаждались и были в гармонии с природой . Они сидели у костра пели песни, рыбачили , но в отличие от первого произведения ребята все за собой убирали"
+      },
+      {
+        "id": "n7",
+        "kind": "claim",
+        "text": "Если все будут сорить, красота природы не останется для будущих поколений",
+        "evidence_type": null,
+        "source_quote": "если все будут наводить грязь, то эта красота не останется для будущих поколений"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n3",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n4",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n5",
+        "kind": "supports"
+      },
+      {
+        "source": "n7",
+        "target": "n1",
+        "kind": "supports"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Быть в гармонии с природой — быть чуточку экологичнее и бережливее",
+        "evidence_type": null,
+        "source_quote": "быть чуточку экологичнее и бережливее"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Гармония с природой — не шуметь, не обижать животных, не ломать их домики, главное не оставлять мусор",
+        "evidence_type": null,
+        "source_quote": "быть в гармонии с природой это не шуметь, не обижать животных и не ломать их домики, а самое главное не оставлять за собой мусор"
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Люди сейчас не соблюдают эти правила: шумят и оставляют за собой мусор",
+        "evidence_type": null,
+        "source_quote": "А люди в наше время не соблюдают эти правила, шумят и оставляют за собой мусор"
+      },
+      {
+        "id": "n4",
+        "kind": "evidence",
+        "text": "Астафьев «Хвостик»: равнодушие людей к природе, Овсянский полуостров после ГЭС стал местом отдыха и мусора",
+        "evidence_type": "example",
+        "source_quote": "Так про это писал Виктор Астафьев в своем произведении «Хвостик»"
+      },
+      {
+        "id": "n5",
+        "kind": "counter",
+        "text": "Рассказ Габбовой «Не пускайте рыжую на озеро» показывает обратное: ребята были в гармонии с природой",
+        "evidence_type": null,
+        "source_quote": "рассказ Елены Габбовой «Не пускайте рыжую на озеро» как раз говорит об обратном"
+      },
+      {
+        "id": "n6",
+        "kind": "evidence",
+        "text": "Ребята ходили в походы, пели у костра, рыбачили и всё убирали за собой",
+        "evidence_type": "example",
+        "source_quote": "там ребята ежегодно ходили в походы, наслаждались и были в гармонии с природой . Они сидели у костра пели песни, рыбачили , но в отличие от первого произведения ребята все за собой убирали"
+      },
+      {
+        "id": "n7",
+        "kind": "claim",
+        "text": "Если все будут сорить, красота природы не останется для будущих поколений",
+        "evidence_type": null,
+        "source_quote": "если все будут наводить грязь, то эта красота не останется для будущих поколений"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n3",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n4",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n5",
+        "kind": "supports"
+      },
+      {
+        "source": "n7",
+        "target": "n1",
+        "kind": "supports"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0016759000000000001,
+    "judge": 0.006764
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2464,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2464,
+          "model": null,
+          "output_tokens": 2859,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 2859,
+      "output_tokens_details": {
+        "thinking_tokens": 1967
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2642,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2642,
+          "model": null,
+          "output_tokens": 148,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 148,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

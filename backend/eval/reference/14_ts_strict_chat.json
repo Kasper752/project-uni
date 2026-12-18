@@ -1,0 +1,109 @@
+{
+  "case_id": "14_ts_strict_chat",
+  "status": "approved",
+  "notes": "Падения в своём проде — data. Соседняя команда — analogy (допустимо example).",
+  "nodes": [
+    {
+      "id": "n1",
+      "kind": "thesis",
+      "text": "Включить strict: true в tsconfig",
+      "evidence_type": null,
+      "source_quote": "го включим strict: true"
+    },
+    {
+      "id": "n2",
+      "kind": "evidence",
+      "text": "В проде за месяц три раза падало на undefined is not a function",
+      "evidence_type": "data",
+      "source_quote": "за месяц три раза падало на undefined is not a function",
+      "alt_evidence_types": [
+        "example"
+      ]
+    },
+    {
+      "id": "n3",
+      "kind": "counter",
+      "text": "На легаси это 400+ ошибок компиляции, спринт уйдёт на фиксы",
+      "evidence_type": null,
+      "source_quote": "на легаси это 400+ ошибок компиляции"
+    },
+    {
+      "id": "n4",
+      "kind": "rebuttal",
+      "text": "Можно включать по папкам или ставить ts-expect-error на старый код",
+      "evidence_type": null,
+      "source_quote": "можно включать по папкам"
+    },
+    {
+      "id": "n5",
+      "kind": "counter",
+      "text": "ts-expect-error по всему коду — тот же any",
+      "evidence_type": null,
+      "source_quote": "ts-expect-error по всему коду это тот же any"
+    },
+    {
+      "id": "n6",
+      "kind": "rebuttal",
+      "text": "ts-expect-error видно в grep, а новый код сразу strict",
+      "evidence_type": null,
+      "source_quote": "это хотя бы видно в grep"
+    },
+    {
+      "id": "n7",
+      "kind": "evidence",
+      "text": "Соседняя команда так сделала и дочистила за два месяца",
+      "evidence_type": "analogy",
+      "source_quote": "В соседней команде так сделали, за два месяца дочистили",
+      "alt_evidence_types": [
+        "example"
+      ]
+    },
+    {
+      "id": "n8",
+      "kind": "evidence",
+      "text": "Команда TypeScript рекомендует strict для новых проектов",
+      "evidence_type": "expert",
+      "source_quote": "TS-команда сама рекомендует strict для новых проектов"
+    }
+  ],
+  "edges": [
+    {
+      "source": "n2",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n3",
+      "target": "n1",
+      "kind": "attacks"
+    },
+    {
+      "source": "n4",
+      "target": "n3",
+      "kind": "attacks"
+    },
+    {
+      "source": "n5",
+      "target": "n4",
+      "kind": "attacks"
+    },
+    {
+      "source": "n6",
+      "target": "n5",
+      "kind": "attacks"
+    },
+    {
+      "source": "n7",
+      "target": "n4",
+      "kind": "supports",
+      "alt_targets": [
+        "n6"
+      ]
+    },
+    {
+      "source": "n8",
+      "target": "n1",
+      "kind": "supports"
+    }
+  ]
+}

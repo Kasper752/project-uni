@@ -1,0 +1,173 @@
+{
+  "case": "12_long_meeting",
+  "rep": 2,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 14.9,
+  "metrics": {
+    "node_recall": 0.9,
+    "node_precision": 1.0,
+    "kind_accuracy": 0.8888888888888888,
+    "evidence_type_accuracy": 0.0,
+    "evidence_type_pairs": 1,
+    "edge_precision": null,
+    "edge_recall": 0.0,
+    "edge_f1": 0.0,
+    "quote_verbatim": 0.8888888888888888,
+    "one_thesis": true,
+    "invented_evidence": 0,
+    "model_nodes": 9,
+    "ref_nodes": 10,
+    "score_model": 0,
+    "score_ref": 20
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": "n3",
+    "n4": "n4",
+    "n5": "n5",
+    "n6": "n6",
+    "n7": "n7",
+    "n8": "n8",
+    "n9": "n9"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Делаем веб-версию как PWA, обёртка под Android — если останется время",
+        "evidence_type": null,
+        "source_quote": "веб-версия как PWA, а если останется время — обёртка под Android"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Преподавателю проще открыть ссылку, чем ставить apk",
+        "evidence_type": null,
+        "source_quote": "ему проще открыть ссылку, чем ставить apk"
+      },
+      {
+        "id": "n3",
+        "kind": "counter",
+        "text": "Мобилка даёт камеру и пуш-уведомления; без пушей приложение о напоминаниях мало смысла",
+        "evidence_type": null,
+        "source_quote": "мобилка — это камера, пуш-уведомления, а у нас приложение про напоминания о лекарствах. Без пушей смысла мало."
+      },
+      {
+        "id": "n4",
+        "kind": "rebuttal",
+        "text": "В браузере тоже есть пуш-уведомления, PWA их поддерживает",
+        "evidence_type": null,
+        "source_quote": "в браузере тоже есть пуш-уведомления, PWA их поддерживает"
+      },
+      {
+        "id": "n5",
+        "kind": "counter",
+        "text": "На айфоне веб-пуши работают, только если сайт добавлен на главный экран; большинство так не сделает",
+        "evidence_type": null,
+        "source_quote": "на айфоне веб-пуши работают только если добавить сайт на главный экран, большинство так не сделает"
+      },
+      {
+        "id": "n6",
+        "kind": "claim",
+        "text": "Никто из команды не писал на Kotlin или Swift, React знают трое",
+        "evidence_type": null,
+        "source_quote": "никто из нас не писал на Kotlin или Swift, а React знают трое"
+      },
+      {
+        "id": "n7",
+        "kind": "counter",
+        "text": "React Native — это тот же React, вариант есть",
+        "evidence_type": null,
+        "source_quote": "есть React Native, тот же React"
+      },
+      {
+        "id": "n8",
+        "kind": "counter",
+        "text": "React Native — это сборка, эмуляторы, подписи, сложно для команды",
+        "evidence_type": null,
+        "source_quote": "React Native — это всё равно сборка, эмуляторы, подписи."
+      },
+      {
+        "id": "n9",
+        "kind": "evidence",
+        "text": "В прошлом семестре на сборку ушло две недели",
+        "evidence_type": null,
+        "source_quote": "Мы в прошлом семестре на сборку убили две недели.</replace>"
+      }
+    ],
+    "edges": []
+  },
+  "cost_usd": {
+    "extract": 0.0015608,
+    "judge": 0.007386
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2153,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2153,
+          "model": null,
+          "output_tokens": 2691,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 2691,
+      "output_tokens_details": {
+        "thinking_tokens": 1952
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2738,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2738,
+          "model": null,
+          "output_tokens": 191,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 191,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

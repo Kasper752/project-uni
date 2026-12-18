@@ -1,0 +1,300 @@
+{
+  "case": "04_dorm_quiet",
+  "rep": 1,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 10.2,
+  "variant": "main",
+  "prompt_sha": "d85c1e36",
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 0.875,
+    "kind_accuracy": 1.0,
+    "evidence_type_accuracy": 1.0,
+    "evidence_type_pairs": 2,
+    "edge_precision": 0.7142857142857143,
+    "edge_recall": 0.8333333333333334,
+    "edge_f1": 0.7692307692307692,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 0,
+    "model_nodes": 8,
+    "ref_nodes": 7,
+    "score_model": 83,
+    "score_ref": 83
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": null,
+    "n4": "n3",
+    "n5": "n4",
+    "n6": "n5",
+    "n7": "n6",
+    "n8": "n7"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Ввести тихие часы с 23:00 до 7:00 в общежитии №3",
+        "evidence_type": null,
+        "source_quote": "Предложение в студсовет общежития №3: ввести тихие часы с 23:00 до 7:00."
+      },
+      {
+        "id": "n2",
+        "kind": "evidence",
+        "text": "За прошлый месяц на этаже было 9 жалоб на ночной шум",
+        "evidence_type": "data",
+        "source_quote": "У нас на этаже за прошлый месяц было 9 жалоб на шум ночью, я сам записывал."
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Ночной шум мешает сну и учёбе",
+        "evidence_type": null,
+        "source_quote": "Мой сосед перед сессией спал по 4 часа из-за соседей сверху и завалил матанализ."
+      },
+      {
+        "id": "n4",
+        "kind": "evidence",
+        "text": "Сосед спал по 4 часа из-за соседей сверху и завалил матанализ",
+        "evidence_type": "anecdote",
+        "source_quote": "Мой сосед перед сессией спал по 4 часа из-за соседей сверху и завалил матанализ."
+      },
+      {
+        "id": "n5",
+        "kind": "counter",
+        "text": "Против будут те, кто работает вечером и приходит поздно",
+        "evidence_type": null,
+        "source_quote": "Против будут те, кто работает вечером и приходит поздно"
+      },
+      {
+        "id": "n6",
+        "kind": "rebuttal",
+        "text": "Речь не о приходе поздно, а о громкой музыке и гостях",
+        "evidence_type": null,
+        "source_quote": "речь не про приход, а про громкую музыку и гостей."
+      },
+      {
+        "id": "n7",
+        "kind": "counter",
+        "text": "Правила всё равно никто не соблюдает",
+        "evidence_type": null,
+        "source_quote": "Ещё говорят, что правила всё равно никто не соблюдает."
+      },
+      {
+        "id": "n8",
+        "kind": "rebuttal",
+        "text": "Нужен дежурный по этажу, который может записать нарушителя",
+        "evidence_type": null,
+        "source_quote": "Поэтому нужен дежурный по этажу, который может записать нарушителя."
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n3",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n5",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n8",
+        "target": "n7",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Ввести тихие часы с 23:00 до 7:00 в общежитии №3",
+        "evidence_type": null,
+        "source_quote": "Предложение в студсовет общежития №3: ввести тихие часы с 23:00 до 7:00."
+      },
+      {
+        "id": "n2",
+        "kind": "evidence",
+        "text": "За прошлый месяц на этаже было 9 жалоб на ночной шум",
+        "evidence_type": "data",
+        "source_quote": "У нас на этаже за прошлый месяц было 9 жалоб на шум ночью, я сам записывал."
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Ночной шум мешает сну и учёбе",
+        "evidence_type": null,
+        "source_quote": "Мой сосед перед сессией спал по 4 часа из-за соседей сверху и завалил матанализ."
+      },
+      {
+        "id": "n4",
+        "kind": "evidence",
+        "text": "Сосед спал по 4 часа из-за соседей сверху и завалил матанализ",
+        "evidence_type": "anecdote",
+        "source_quote": "Мой сосед перед сессией спал по 4 часа из-за соседей сверху и завалил матанализ."
+      },
+      {
+        "id": "n5",
+        "kind": "counter",
+        "text": "Против будут те, кто работает вечером и приходит поздно",
+        "evidence_type": null,
+        "source_quote": "Против будут те, кто работает вечером и приходит поздно"
+      },
+      {
+        "id": "n6",
+        "kind": "rebuttal",
+        "text": "Речь не о приходе поздно, а о громкой музыке и гостях",
+        "evidence_type": null,
+        "source_quote": "речь не про приход, а про громкую музыку и гостей."
+      },
+      {
+        "id": "n7",
+        "kind": "counter",
+        "text": "Правила всё равно никто не соблюдает",
+        "evidence_type": null,
+        "source_quote": "Ещё говорят, что правила всё равно никто не соблюдает."
+      },
+      {
+        "id": "n8",
+        "kind": "rebuttal",
+        "text": "Нужен дежурный по этажу, который может записать нарушителя",
+        "evidence_type": null,
+        "source_quote": "Поэтому нужен дежурный по этажу, который может записать нарушителя."
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n3",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n5",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n8",
+        "target": "n7",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0012467000000000001,
+    "judge": 0.005922
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2047,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2047,
+          "model": null,
+          "output_tokens": 2084,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 2084,
+      "output_tokens_details": {
+        "thinking_tokens": 1199
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2121,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2121,
+          "model": null,
+          "output_tokens": 168,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 168,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

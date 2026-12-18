@@ -1,0 +1,275 @@
+{
+  "case": "09_social_media_rant",
+  "rep": 2,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 9.2,
+  "variant": "main",
+  "prompt_sha": "d85c1e36",
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 1.0,
+    "kind_accuracy": 1.0,
+    "evidence_type_accuracy": null,
+    "evidence_type_pairs": 0,
+    "edge_precision": 1.0,
+    "edge_recall": 1.0,
+    "edge_f1": 1.0,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 0,
+    "model_nodes": 7,
+    "ref_nodes": 7,
+    "score_model": 32,
+    "score_ref": 32
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": "n3",
+    "n4": "n4",
+    "n5": "n5",
+    "n6": "n6",
+    "n7": "n7"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Соцсети надо запрещать до 16 лет",
+        "evidence_type": null,
+        "source_quote": "Соцсети надо запрещать до 16 лет."
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Подростки в соцсетях просто деградируют",
+        "evidence_type": null,
+        "source_quote": "Подростки там просто деградируют."
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Подростки перестают читать книги и разучились нормально разговаривать",
+        "evidence_type": null,
+        "source_quote": "Они перестают читать книги, разучились нормально разговаривать."
+      },
+      {
+        "id": "n4",
+        "kind": "claim",
+        "text": "Ленты специально сделаны так, чтобы залипать",
+        "evidence_type": null,
+        "source_quote": "Все эти ленты специально сделаны так, чтобы залипать."
+      },
+      {
+        "id": "n5",
+        "kind": "claim",
+        "text": "Родители не справляются, значит должно вмешаться государство",
+        "evidence_type": null,
+        "source_quote": "Родители не справляются, значит должно вмешаться государство."
+      },
+      {
+        "id": "n6",
+        "kind": "counter",
+        "text": "Запрет нарушает свободу",
+        "evidence_type": null,
+        "source_quote": "Кто говорит про свободу"
+      },
+      {
+        "id": "n7",
+        "kind": "rebuttal",
+        "text": "Свобода не для детей: им и алкоголь не продают",
+        "evidence_type": null,
+        "source_quote": "свобода не для детей, им и алкоголь не продают."
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n6",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Соцсети надо запрещать до 16 лет",
+        "evidence_type": null,
+        "source_quote": "Соцсети надо запрещать до 16 лет."
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Подростки в соцсетях просто деградируют",
+        "evidence_type": null,
+        "source_quote": "Подростки там просто деградируют."
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Подростки перестают читать книги и разучились нормально разговаривать",
+        "evidence_type": null,
+        "source_quote": "Они перестают читать книги, разучились нормально разговаривать."
+      },
+      {
+        "id": "n4",
+        "kind": "claim",
+        "text": "Ленты специально сделаны так, чтобы залипать",
+        "evidence_type": null,
+        "source_quote": "Все эти ленты специально сделаны так, чтобы залипать."
+      },
+      {
+        "id": "n5",
+        "kind": "claim",
+        "text": "Родители не справляются, значит должно вмешаться государство",
+        "evidence_type": null,
+        "source_quote": "Родители не справляются, значит должно вмешаться государство."
+      },
+      {
+        "id": "n6",
+        "kind": "counter",
+        "text": "Запрет нарушает свободу",
+        "evidence_type": null,
+        "source_quote": "Кто говорит про свободу"
+      },
+      {
+        "id": "n7",
+        "kind": "rebuttal",
+        "text": "Свобода не для детей: им и алкоголь не продают",
+        "evidence_type": null,
+        "source_quote": "свобода не для детей, им и алкоголь не продают."
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n6",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0010582999999999999,
+    "judge": 0.005032
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1978,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1978,
+          "model": null,
+          "output_tokens": 1721,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 1721,
+      "output_tokens_details": {
+        "thinking_tokens": 1135
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1761,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1761,
+          "model": null,
+          "output_tokens": 151,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 151,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "case": "14_ts_strict_chat",
+  "rep": 1,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 9.0,
+  "variant": "main",
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 1.0,
+    "kind_accuracy": 1.0,
+    "evidence_type_accuracy": 0.6666666666666666,
+    "evidence_type_pairs": 3,
+    "edge_precision": 1.0,
+    "edge_recall": 1.0,
+    "edge_f1": 1.0,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 0,
+    "model_nodes": 8,
+    "ref_nodes": 8,
+    "score_model": 91,
+    "score_ref": 91
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": "n3",
+    "n4": "n4",
+    "n5": "n5",
+    "n6": "n6",
+    "n7": "n7",
+    "n8": "n8"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Нужно включить strict: true в tsconfig фронтенда",
+        "evidence_type": null,
+        "source_quote": "го включим strict: true"
+      },
+      {
+        "id": "n2",
+        "kind": "evidence",
+        "text": "В проде за месяц три раза падало на undefined is not a function",
+        "evidence_type": "data",
+        "source_quote": "у нас в проде за месяц три раза падало на undefined is not a function"
+      },
+      {
+        "id": "n3",
+        "kind": "counter",
+        "text": "На легаси 400+ ошибок компиляции, спринт уйдёт только на фиксы",
+        "evidence_type": null,
+        "source_quote": "на легаси это 400+ ошибок компиляции, спринт уйдёт только на фиксы"
+      },
+      {
+        "id": "n4",
+        "kind": "rebuttal",
+        "text": "Не обязательно включать всё сразу: можно по папкам или ts-expect-error на старое",
+        "evidence_type": null,
+        "source_quote": "можно включать по папкам через отдельный tsconfig или ts-expect-error на старое"
+      },
+      {
+        "id": "n5",
+        "kind": "counter",
+        "text": "ts-expect-error по всему коду — тот же any, только с другим названием",
+        "evidence_type": null,
+        "source_quote": "ts-expect-error по всему коду это тот же any, только с другим названием"
+      },
+      {
+        "id": "n6",
+        "kind": "rebuttal",
+        "text": "ts-expect-error видно в grep, и новый код уже будет strict",
+        "evidence_type": null,
+        "source_quote": "это хотя бы видно в grep и новый код уже будет strict"
+      },
+      {
+        "id": "n7",
+        "kind": "evidence",
+        "text": "В соседней команде так сделали, за два месяца дочистили",
+        "evidence_type": "anecdote",
+        "source_quote": "В соседней команде так сделали, за два месяца дочистили"
+      },
+      {
+        "id": "n8",
+        "kind": "evidence",
+        "text": "TS-команда рекомендует strict для новых проектов",
+        "evidence_type": "expert",
+        "source_quote": "TS-команда сама рекомендует strict для новых проектов"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n4",
+        "target": "n3",
+        "kind": "attacks"
+      },
+      {
+        "source": "n5",
+        "target": "n4",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n5",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n6",
+        "kind": "supports"
+      },
+      {
+        "source": "n8",
+        "target": "n1",
+        "kind": "supports"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Нужно включить strict: true в tsconfig фронтенда",
+        "evidence_type": null,
+        "source_quote": "го включим strict: true"
+      },
+      {
+        "id": "n2",
+        "kind": "evidence",
+        "text": "В проде за месяц три раза падало на undefined is not a function",
+        "evidence_type": "data",
+        "source_quote": "у нас в проде за месяц три раза падало на undefined is not a function"
+      },
+      {
+        "id": "n3",
+        "kind": "counter",
+        "text": "На легаси 400+ ошибок компиляции, спринт уйдёт только на фиксы",
+        "evidence_type": null,
+        "source_quote": "на легаси это 400+ ошибок компиляции, спринт уйдёт только на фиксы"
+      },
+      {
+        "id": "n4",
+        "kind": "rebuttal",
+        "text": "Не обязательно включать всё сразу: можно по папкам или ts-expect-error на старое",
+        "evidence_type": null,
+        "source_quote": "можно включать по папкам через отдельный tsconfig или ts-expect-error на старое"
+      },
+      {
+        "id": "n5",
+        "kind": "counter",
+        "text": "ts-expect-error по всему коду — тот же any, только с другим названием",
+        "evidence_type": null,
+        "source_quote": "ts-expect-error по всему коду это тот же any, только с другим названием"
+      },
+      {
+        "id": "n6",
+        "kind": "rebuttal",
+        "text": "ts-expect-error видно в grep, и новый код уже будет strict",
+        "evidence_type": null,
+        "source_quote": "это хотя бы видно в grep и новый код уже будет strict"
+      },
+      {
+        "id": "n7",
+        "kind": "evidence",
+        "text": "В соседней команде так сделали, за два месяца дочистили",
+        "evidence_type": "anecdote",
+        "source_quote": "В соседней команде так сделали, за два месяца дочистили"
+      },
+      {
+        "id": "n8",
+        "kind": "evidence",
+        "text": "TS-команда рекомендует strict для новых проектов",
+        "evidence_type": "expert",
+        "source_quote": "TS-команда сама рекомендует strict для новых проектов"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n4",
+        "target": "n3",
+        "kind": "attacks"
+      },
+      {
+        "source": "n5",
+        "target": "n4",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n5",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n6",
+        "kind": "supports"
+      },
+      {
+        "source": "n8",
+        "target": "n1",
+        "kind": "supports"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0010727,
+    "judge": 0.00601
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1852,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1852,
+          "model": null,
+          "output_tokens": 1775,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 1775,
+      "output_tokens_details": {
+        "thinking_tokens": 979
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2150,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2150,
+          "model": null,
+          "output_tokens": 171,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 171,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "prompt_sha": "f707979e"
+}

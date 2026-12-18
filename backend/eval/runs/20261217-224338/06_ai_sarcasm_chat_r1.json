@@ -1,0 +1,227 @@
+{
+  "case": "06_ai_sarcasm_chat",
+  "rep": 1,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 15.8,
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 0.6,
+    "kind_accuracy": 0.16666666666666666,
+    "evidence_type_accuracy": 1.0,
+    "evidence_type_pairs": 1,
+    "edge_precision": 0.2222222222222222,
+    "edge_recall": 0.4,
+    "edge_f1": 0.2857142857142857,
+    "quote_verbatim": 0.9,
+    "one_thesis": true,
+    "invented_evidence": 1,
+    "model_nodes": 10,
+    "ref_nodes": 6,
+    "score_model": 35,
+    "score_ref": 20
+  },
+  "matching": {
+    "n1": null,
+    "n2": "n1",
+    "n3": "n2",
+    "n4": null,
+    "n5": "n3",
+    "n6": "n4",
+    "n7": null,
+    "n8": "n5",
+    "n9": "n6",
+    "n10": null
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Программирование стоит учить, даже если есть ИИ",
+        "evidence_type": null,
+        "source_quote": null
+      },
+      {
+        "id": "n2",
+        "kind": "counter",
+        "text": "Учить код не нужно, через пару лет ИИ будет писать всё сам",
+        "evidence_type": null,
+        "source_quote": "зачем вообще учить код, через пару лет ИИ будет писать всё сам"
+      },
+      {
+        "id": "n3",
+        "kind": "rebuttal",
+        "text": "Калькулятор тоже должен был отменить математиков, но они работают",
+        "evidence_type": null,
+        "source_quote": "калькулятор тоже должен был отменить математиков, и где они все? правильно, работают"
+      },
+      {
+        "id": "n4",
+        "kind": "evidence",
+        "text": "Калькулятор не отменил профессию математика",
+        "evidence_type": "analogy",
+        "source_quote": "калькулятор тоже должен был отменить математиков"
+      },
+      {
+        "id": "n5",
+        "kind": "counter",
+        "text": "Калькулятор не решает задачи, а ИИ решает олимпиадные задачи",
+        "evidence_type": null,
+        "source_quote": "калькулятор не умеет решать задачи, а ИИ уже решает олимпиадки"
+      },
+      {
+        "id": "n6",
+        "kind": "claim",
+        "text": "Решения ИИ должен проверять человек, а без знаний ошибку не увидишь",
+        "evidence_type": null,
+        "source_quote": "без знаний ты даже ошибку не увидишь"
+      },
+      {
+        "id": "n7",
+        "kind": "rebuttal",
+        "text": "ИИ решает, но кто-то должен понять, правильно ли решение",
+        "evidence_type": null,
+        "source_quote": "решает, а потом кто-то должен понять, правильно ли он решил"
+      },
+      {
+        "id": "n8",
+        "kind": "counter",
+        "text": "Проверять решения — не то же самое, что писать их",
+        "evidence_type": null,
+        "source_quote": "проверять — это не то же самое, что писать"
+      },
+      {
+        "id": "n9",
+        "kind": "evidence",
+        "text": "На практике весь день искали баг, который ИИ вписал в код",
+        "evidence_type": "anecdote",
+        "source_quote": "на прошлой практике мы весь день искали баг, который ИИ аккуратно вписал в код"
+      },
+      {
+        "id": "n10",
+        "kind": "rebuttal",
+        "text": "При знании основ баг нашли бы за час, значит проверка требует знаний",
+        "evidence_type": null,
+        "source_quote": "Знала бы основы — нашла бы за час"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n3",
+        "target": "n2",
+        "kind": "attacks"
+      },
+      {
+        "source": "n4",
+        "target": "n3",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n4",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n5",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n8",
+        "target": "n6",
+        "kind": "attacks"
+      },
+      {
+        "source": "n10",
+        "target": "n8",
+        "kind": "attacks"
+      },
+      {
+        "source": "n9",
+        "target": "n10",
+        "kind": "supports"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0014938,
+    "judge": 0.006406
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1858,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1858,
+          "model": null,
+          "output_tokens": 2616,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 2616,
+      "output_tokens_details": {
+        "thinking_tokens": 1659
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2208,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2208,
+          "model": null,
+          "output_tokens": 199,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 199,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

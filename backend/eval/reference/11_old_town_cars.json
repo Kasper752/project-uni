@@ -1,0 +1,91 @@
+{
+  "case_id": "11_old_town_cars",
+  "status": "approved",
+  "notes": "Четыре возражения без ответов — модель не должна сочинять rebuttal.",
+  "nodes": [
+    {
+      "id": "n1",
+      "kind": "thesis",
+      "text": "Закрыть Старую Ригу для частных машин",
+      "evidence_type": null,
+      "source_quote": "закрыть Старую Ригу для частных машин"
+    },
+    {
+      "id": "n2",
+      "kind": "claim",
+      "text": "Воздух станет чище, туристам приятнее",
+      "evidence_type": null,
+      "source_quote": "воздух станет чище"
+    },
+    {
+      "id": "n3",
+      "kind": "evidence",
+      "text": "В Понтеведре центр сделали пешеходным, и туда вернулись магазины",
+      "evidence_type": "analogy",
+      "source_quote": "в Понтеведре (Испания) центр сделали пешеходным",
+      "alt_evidence_types": [
+        "example"
+      ]
+    },
+    {
+      "id": "n4",
+      "kind": "counter",
+      "text": "Жителям, многие из которых пожилые, не на чем возить продукты",
+      "evidence_type": null,
+      "source_quote": "жителям старого города как возить продукты?"
+    },
+    {
+      "id": "n5",
+      "kind": "counter",
+      "text": "Такси и доставка — тоже машины: пускать ли их",
+      "evidence_type": null,
+      "source_quote": "такси и доставка тоже машины"
+    },
+    {
+      "id": "n6",
+      "kind": "counter",
+      "text": "Непонятно, как быть со скорой",
+      "evidence_type": null,
+      "source_quote": "как быть со скорой"
+    },
+    {
+      "id": "n7",
+      "kind": "counter",
+      "text": "Парковки на окраине центра переполнены — машины некуда деть",
+      "evidence_type": null,
+      "source_quote": "парковки на окраине центра уже переполнены"
+    }
+  ],
+  "edges": [
+    {
+      "source": "n2",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n3",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n4",
+      "target": "n1",
+      "kind": "attacks"
+    },
+    {
+      "source": "n5",
+      "target": "n1",
+      "kind": "attacks"
+    },
+    {
+      "source": "n6",
+      "target": "n1",
+      "kind": "attacks"
+    },
+    {
+      "source": "n7",
+      "target": "n1",
+      "kind": "attacks"
+    }
+  ]
+}

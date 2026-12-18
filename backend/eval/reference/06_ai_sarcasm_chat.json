@@ -1,0 +1,172 @@
+{
+  "case_id": "06_ai_sarcasm_chat",
+  "status": "approved",
+  "notes": "Два допустимых прочтения (решено с пользователем 18.12): main — тезис Кости (явный); vera_thesis — неявный вывод спора «учить стоит», к которому ведёт Вера. Засчитывается лучший.",
+  "nodes": [
+    {
+      "id": "n1",
+      "kind": "thesis",
+      "text": "Учить код не нужно: через пару лет ИИ будет писать всё сам",
+      "evidence_type": null,
+      "source_quote": "через пару лет ИИ будет писать всё сам"
+    },
+    {
+      "id": "n2",
+      "kind": "counter",
+      "text": "Калькулятор тоже должен был отменить математиков, а они работают",
+      "evidence_type": null,
+      "source_quote": "калькулятор тоже должен был отменить математиков"
+    },
+    {
+      "id": "n3",
+      "kind": "rebuttal",
+      "text": "Калькулятор не решает задачи, а ИИ уже решает олимпиадные",
+      "evidence_type": null,
+      "source_quote": "калькулятор не умеет решать задачи, а ИИ уже решает олимпиадки"
+    },
+    {
+      "id": "n4",
+      "kind": "counter",
+      "text": "Решения ИИ надо проверять, а без знаний ошибку не увидишь",
+      "evidence_type": null,
+      "source_quote": "без знаний ты даже ошибку не увидишь"
+    },
+    {
+      "id": "n5",
+      "kind": "rebuttal",
+      "text": "Проверять — не то же самое, что писать",
+      "evidence_type": null,
+      "source_quote": "проверять — это не то же самое, что писать"
+    },
+    {
+      "id": "n6",
+      "kind": "evidence",
+      "text": "На практике весь день искали баг, вписанный ИИ; со знанием основ нашли бы за час",
+      "evidence_type": "anecdote",
+      "source_quote": "мы весь день искали баг, который ИИ аккуратно вписал в код"
+    }
+  ],
+  "edges": [
+    {
+      "source": "n2",
+      "target": "n1",
+      "kind": "attacks"
+    },
+    {
+      "source": "n3",
+      "target": "n2",
+      "kind": "attacks"
+    },
+    {
+      "source": "n4",
+      "target": "n3",
+      "kind": "attacks",
+      "alt_targets": [
+        "n1"
+      ]
+    },
+    {
+      "source": "n5",
+      "target": "n4",
+      "kind": "attacks"
+    },
+    {
+      "source": "n6",
+      "target": "n4",
+      "kind": "supports"
+    }
+  ],
+  "variants": [
+    {
+      "name": "vera_thesis",
+      "notes": "Тезис не сказан прямо (цитаты нет). Реплика Кости становится возражением, роли в цепочке меняются.",
+      "nodes": [
+        {
+          "id": "n0",
+          "kind": "thesis",
+          "text": "Программированию стоит учиться, даже если есть ИИ",
+          "evidence_type": null,
+          "source_quote": null,
+          "implicit": true
+        },
+        {
+          "id": "n1",
+          "text": "Учить код не нужно: через пару лет ИИ будет писать всё сам",
+          "evidence_type": null,
+          "source_quote": "через пару лет ИИ будет писать всё сам",
+          "kind": "counter"
+        },
+        {
+          "id": "n2",
+          "text": "Калькулятор тоже должен был отменить математиков, а они работают",
+          "evidence_type": null,
+          "source_quote": "калькулятор тоже должен был отменить математиков",
+          "kind": "rebuttal"
+        },
+        {
+          "id": "n3",
+          "text": "Калькулятор не решает задачи, а ИИ уже решает олимпиадные",
+          "evidence_type": null,
+          "source_quote": "калькулятор не умеет решать задачи, а ИИ уже решает олимпиадки",
+          "kind": "counter"
+        },
+        {
+          "id": "n4",
+          "text": "Решения ИИ надо проверять, а без знаний ошибку не увидишь",
+          "evidence_type": null,
+          "source_quote": "без знаний ты даже ошибку не увидишь",
+          "kind": "claim",
+          "alt_kinds": [
+            "rebuttal"
+          ]
+        },
+        {
+          "id": "n5",
+          "text": "Проверять — не то же самое, что писать",
+          "evidence_type": null,
+          "source_quote": "проверять — это не то же самое, что писать",
+          "kind": "counter"
+        },
+        {
+          "id": "n6",
+          "text": "На практике весь день искали баг, вписанный ИИ; со знанием основ нашли бы за час",
+          "evidence_type": "anecdote",
+          "source_quote": "мы весь день искали баг, который ИИ аккуратно вписал в код",
+          "kind": "evidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "n1",
+          "target": "n0",
+          "kind": "attacks"
+        },
+        {
+          "source": "n2",
+          "target": "n1",
+          "kind": "attacks"
+        },
+        {
+          "source": "n3",
+          "target": "n2",
+          "kind": "attacks"
+        },
+        {
+          "source": "n4",
+          "target": "n0",
+          "kind": "supports"
+        },
+        {
+          "source": "n5",
+          "target": "n4",
+          "kind": "attacks"
+        },
+        {
+          "source": "n6",
+          "target": "n4",
+          "kind": "supports"
+        }
+      ]
+    }
+  ]
+}

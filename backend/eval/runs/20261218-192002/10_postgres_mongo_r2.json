@@ -1,0 +1,300 @@
+{
+  "case": "10_postgres_mongo",
+  "rep": 2,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 9.9,
+  "variant": "main",
+  "prompt_sha": "d85c1e36",
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 1.0,
+    "kind_accuracy": 1.0,
+    "evidence_type_accuracy": null,
+    "evidence_type_pairs": 0,
+    "edge_precision": 1.0,
+    "edge_recall": 1.0,
+    "edge_f1": 1.0,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 0,
+    "model_nodes": 8,
+    "ref_nodes": 8,
+    "score_model": 17,
+    "score_ref": 17
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n4",
+    "n3": "n5",
+    "n4": "n6",
+    "n5": "n7",
+    "n6": "n2",
+    "n7": "n3",
+    "n8": "n8"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Для трекера привычек лучше выбрать Postgres",
+        "evidence_type": null,
+        "source_quote": "Итого склоняюсь к Postgres"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Отчёты «сколько дней подряд» в SQL проще, через джойны и оконные функции",
+        "evidence_type": null,
+        "source_quote": "отчёты \"сколько дней подряд\" — это джойны и оконные функции, в SQL проще"
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Команда знает Postgres, его проходили на курсе по БД",
+        "evidence_type": null,
+        "source_quote": "на курсе по БД мы его проходили, все умеют"
+      },
+      {
+        "id": "n4",
+        "kind": "rebuttal",
+        "text": "Гибкость схемы можно получить через jsonb в Postgres",
+        "evidence_type": null,
+        "source_quote": "гибкость можно получить через jsonb"
+      },
+      {
+        "id": "n5",
+        "kind": "counter",
+        "text": "Миграции схемы придётся писать вручную",
+        "evidence_type": null,
+        "source_quote": "миграции схемы писать"
+      },
+      {
+        "id": "n6",
+        "kind": "counter",
+        "text": "Схема Mongo гибкая: привычки у разных пользователей разные",
+        "evidence_type": null,
+        "source_quote": "схема гибкая, привычки у разных пользователей разные"
+      },
+      {
+        "id": "n7",
+        "kind": "counter",
+        "text": "JSON приходит прямо из фронта, в Mongo его можно сохранять как есть",
+        "evidence_type": null,
+        "source_quote": "JSON прямо из фронта"
+      },
+      {
+        "id": "n8",
+        "kind": "rebuttal",
+        "text": "Гибкость Mongo не так нужна, у привычки по сути 5 полей",
+        "evidence_type": null,
+        "source_quote": "Гибкость Mongo нам не так нужна, у привычки по сути 5 полей."
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n4",
+        "target": "n6",
+        "kind": "attacks"
+      },
+      {
+        "source": "n8",
+        "target": "n6",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Для трекера привычек лучше выбрать Postgres",
+        "evidence_type": null,
+        "source_quote": "Итого склоняюсь к Postgres"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Отчёты «сколько дней подряд» в SQL проще, через джойны и оконные функции",
+        "evidence_type": null,
+        "source_quote": "отчёты \"сколько дней подряд\" — это джойны и оконные функции, в SQL проще"
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Команда знает Postgres, его проходили на курсе по БД",
+        "evidence_type": null,
+        "source_quote": "на курсе по БД мы его проходили, все умеют"
+      },
+      {
+        "id": "n4",
+        "kind": "rebuttal",
+        "text": "Гибкость схемы можно получить через jsonb в Postgres",
+        "evidence_type": null,
+        "source_quote": "гибкость можно получить через jsonb"
+      },
+      {
+        "id": "n5",
+        "kind": "counter",
+        "text": "Миграции схемы придётся писать вручную",
+        "evidence_type": null,
+        "source_quote": "миграции схемы писать"
+      },
+      {
+        "id": "n6",
+        "kind": "counter",
+        "text": "Схема Mongo гибкая: привычки у разных пользователей разные",
+        "evidence_type": null,
+        "source_quote": "схема гибкая, привычки у разных пользователей разные"
+      },
+      {
+        "id": "n7",
+        "kind": "counter",
+        "text": "JSON приходит прямо из фронта, в Mongo его можно сохранять как есть",
+        "evidence_type": null,
+        "source_quote": "JSON прямо из фронта"
+      },
+      {
+        "id": "n8",
+        "kind": "rebuttal",
+        "text": "Гибкость Mongo не так нужна, у привычки по сути 5 полей",
+        "evidence_type": null,
+        "source_quote": "Гибкость Mongo нам не так нужна, у привычки по сути 5 полей."
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n4",
+        "target": "n6",
+        "kind": "attacks"
+      },
+      {
+        "source": "n8",
+        "target": "n6",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0011995999999999999,
+    "judge": 0.005778
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2041,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2041,
+          "model": null,
+          "output_tokens": 1991,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 1991,
+      "output_tokens_details": {
+        "thinking_tokens": 1186
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2034,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2034,
+          "model": null,
+          "output_tokens": 171,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 171,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

@@ -1,0 +1,119 @@
+:root {
+  color-scheme: light;
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --text: #1c2330;
+  --muted: #5b6577;
+  --border: #d9dde5;
+  --accent: #2f5bd3;
+  --support: #2e7d4f;
+  --attack: #c2412d;
+  --high: #c2412d;
+  --medium: #b7791f;
+  --low: #5b6577;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1 { font-size: 1.5rem; margin: 0 0 0.25rem; }
+h2 { font-size: 1rem; margin: 1.25rem 0 0.5rem; }
+.muted { color: var(--muted); }
+
+.layout { display: grid; grid-template-columns: 380px 1fr; height: 100vh; }
+.panel {
+  padding: 1.25rem;
+  overflow-y: auto;
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.canvas { position: relative; }
+/* xyflow follows the OS dark mode via light-dark(); this app is light-only */
+.canvas .react-flow { color-scheme: light; }
+.empty { display: grid; place-items: center; height: 100%; margin: 0; }
+
+.label { font-weight: 600; }
+textarea {
+  width: 100%;
+  font: inherit;
+  padding: 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  resize: vertical;
+}
+.checkbox { display: flex; gap: 0.5rem; align-items: center; font-size: 0.9rem; }
+
+.panel button {
+  font: inherit;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+.panel button:disabled { opacity: 0.5; cursor: not-allowed; }
+.panel button.secondary { background: transparent; color: var(--accent); }
+.panel button.link {
+  background: none;
+  border: none;
+  color: inherit;
+  padding: 0;
+  text-align: left;
+}
+button:focus-visible, textarea:focus-visible, input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.error { color: var(--high); margin: 0; }
+
+.score { display: flex; gap: 1.25rem; align-items: center; margin-top: 1rem; }
+.score__big { font-size: 2.5rem; font-weight: 700; line-height: 1; }
+.score__big span { font-size: 1rem; font-weight: 400; }
+.score dl { display: grid; grid-template-columns: auto auto; gap: 0.1rem 0.75rem; margin: 0; font-size: 0.9rem; }
+.score dd { margin: 0; font-weight: 600; text-align: right; }
+
+.issues { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.4rem; }
+.issues li { padding-left: 0.6rem; border-left: 3px solid var(--low); font-size: 0.9rem; }
+.issues .sev-high { border-color: var(--high); }
+.issues .sev-medium { border-color: var(--medium); }
+.card blockquote { margin: 0 0 0.75rem; font-size: 0.9rem; }
+
+.arg-node {
+  width: 220px;
+  min-height: 96px;
+  padding: 0.5rem 0.65rem;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  font-size: 0.85rem;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.06);
+}
+.arg-node.selected { outline: 3px solid var(--accent); outline-offset: 2px; }
+.arg-node.kind-thesis { border-color: var(--accent); background: #eef2fd; }
+.arg-node.kind-counter { border-color: var(--attack); }
+.arg-node.kind-rebuttal { border-color: var(--support); }
+.arg-node.issue-high { box-shadow: 0 0 0 4px rgb(194 65 45 / 0.25); }
+.arg-node.issue-medium { box-shadow: 0 0 0 4px rgb(183 121 31 / 0.25); }
+.arg-node__head {
+  display: flex;
+  gap: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.25rem;
+}
+.arg-node__strength { margin-left: auto; color: var(--muted); }
+
+@media (max-width: 800px) {
+  .layout { grid-template-columns: 1fr; grid-template-rows: auto 70vh; height: auto; }
+  .panel { border-right: none; border-bottom: 1px solid var(--border); }
+}

@@ -1,0 +1,325 @@
+{
+  "case": "15_homework_concession",
+  "rep": 2,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 14.0,
+  "variant": "main",
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 0.6666666666666666,
+    "kind_accuracy": 0.8333333333333334,
+    "evidence_type_accuracy": 1.0,
+    "evidence_type_pairs": 1,
+    "edge_precision": 0.375,
+    "edge_recall": 0.6,
+    "edge_f1": 0.4615384615384615,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 1,
+    "model_nodes": 9,
+    "ref_nodes": 6,
+    "score_model": 25,
+    "score_ref": 25
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": null,
+    "n4": "n3",
+    "n5": null,
+    "n6": "n4",
+    "n7": null,
+    "n8": "n6",
+    "n9": "n5"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Не отменять домашку, а ограничить по времени и запретить задания, требующие помощи взрослых",
+        "evidence_type": null,
+        "source_quote": "Итог: не отменять, а ограничить по времени и запретить задания, требующие помощи взрослых."
+      },
+      {
+        "id": "n2",
+        "kind": "counter",
+        "text": "Домашка в младших классах почти не влияет на оценки",
+        "evidence_type": null,
+        "source_quote": "Автор прав в одном: в младших классах домашка почти не влияет на оценки"
+      },
+      {
+        "id": "n3",
+        "kind": "evidence",
+        "text": "Обзоры исследований показывают слабое влияние домашки на оценки в младших классах (Купер, 2006)",
+        "evidence_type": "expert",
+        "source_quote": "это показывают обзоры исследований (Купер, 2006)"
+      },
+      {
+        "id": "n4",
+        "kind": "claim",
+        "text": "Короткие задания приучают ребёнка к самостоятельной работе",
+        "evidence_type": null,
+        "source_quote": "Короткие задания на 15–20 минут приучают ребёнка к самостоятельной работе"
+      },
+      {
+        "id": "n5",
+        "kind": "claim",
+        "text": "Самостоятельность пригодится в средней школе, где без домашки уже никак",
+        "evidence_type": null,
+        "source_quote": "это пригодится в средней школе, где без домашки уже никак"
+      },
+      {
+        "id": "n6",
+        "kind": "counter",
+        "text": "Домашка — это нагрузка на родителей",
+        "evidence_type": null,
+        "source_quote": "Автор пишет, что домашка — это нагрузка на родителей."
+      },
+      {
+        "id": "n7",
+        "kind": "rebuttal",
+        "text": "Нагрузка возникает только от проектов, которые ребёнок не может сделать сам",
+        "evidence_type": null,
+        "source_quote": "Да, если задают проекты, которые ребёнок не может сделать сам."
+      },
+      {
+        "id": "n8",
+        "kind": "evidence",
+        "text": "Дочь во втором классе делала семейные проекты, по сути их делали родители",
+        "evidence_type": "anecdote",
+        "source_quote": "Моя дочь во втором классе как раз делала такие \"семейные проекты\" — по сути их делали мы с мужем."
+      },
+      {
+        "id": "n9",
+        "kind": "claim",
+        "text": "Надо запретить проекты, которые ребёнок не может сделать сам, а не всю домашку",
+        "evidence_type": null,
+        "source_quote": "Значит, надо запретить такие проекты, а не всю домашку."
+      }
+    ],
+    "edges": [
+      {
+        "source": "n3",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n4",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n6",
+        "kind": "attacks"
+      },
+      {
+        "source": "n8",
+        "target": "n7",
+        "kind": "supports"
+      },
+      {
+        "source": "n9",
+        "target": "n1",
+        "kind": "supports"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Не отменять домашку, а ограничить по времени и запретить задания, требующие помощи взрослых",
+        "evidence_type": null,
+        "source_quote": "Итог: не отменять, а ограничить по времени и запретить задания, требующие помощи взрослых."
+      },
+      {
+        "id": "n2",
+        "kind": "counter",
+        "text": "Домашка в младших классах почти не влияет на оценки",
+        "evidence_type": null,
+        "source_quote": "Автор прав в одном: в младших классах домашка почти не влияет на оценки"
+      },
+      {
+        "id": "n3",
+        "kind": "evidence",
+        "text": "Обзоры исследований показывают слабое влияние домашки на оценки в младших классах (Купер, 2006)",
+        "evidence_type": "expert",
+        "source_quote": "это показывают обзоры исследований (Купер, 2006)"
+      },
+      {
+        "id": "n4",
+        "kind": "claim",
+        "text": "Короткие задания приучают ребёнка к самостоятельной работе",
+        "evidence_type": null,
+        "source_quote": "Короткие задания на 15–20 минут приучают ребёнка к самостоятельной работе"
+      },
+      {
+        "id": "n5",
+        "kind": "claim",
+        "text": "Самостоятельность пригодится в средней школе, где без домашки уже никак",
+        "evidence_type": null,
+        "source_quote": "это пригодится в средней школе, где без домашки уже никак"
+      },
+      {
+        "id": "n6",
+        "kind": "counter",
+        "text": "Домашка — это нагрузка на родителей",
+        "evidence_type": null,
+        "source_quote": "Автор пишет, что домашка — это нагрузка на родителей."
+      },
+      {
+        "id": "n7",
+        "kind": "rebuttal",
+        "text": "Нагрузка возникает только от проектов, которые ребёнок не может сделать сам",
+        "evidence_type": null,
+        "source_quote": "Да, если задают проекты, которые ребёнок не может сделать сам."
+      },
+      {
+        "id": "n8",
+        "kind": "evidence",
+        "text": "Дочь во втором классе делала семейные проекты, по сути их делали родители",
+        "evidence_type": "anecdote",
+        "source_quote": "Моя дочь во втором классе как раз делала такие \"семейные проекты\" — по сути их делали мы с мужем."
+      },
+      {
+        "id": "n9",
+        "kind": "claim",
+        "text": "Надо запретить проекты, которые ребёнок не может сделать сам, а не всю домашку",
+        "evidence_type": null,
+        "source_quote": "Значит, надо запретить такие проекты, а не всю домашку."
+      }
+    ],
+    "edges": [
+      {
+        "source": "n3",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n4",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n6",
+        "kind": "attacks"
+      },
+      {
+        "source": "n8",
+        "target": "n7",
+        "kind": "supports"
+      },
+      {
+        "source": "n9",
+        "target": "n1",
+        "kind": "supports"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0017067999999999999,
+    "judge": 0.006344
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1898,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1898,
+          "model": null,
+          "output_tokens": 3034,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 3034,
+      "output_tokens_details": {
+        "thinking_tokens": 2021
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2262,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2262,
+          "model": null,
+          "output_tokens": 182,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 182,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "prompt_sha": "f707979e"
+}

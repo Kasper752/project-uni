@@ -1,0 +1,275 @@
+{
+  "case": "15_homework_concession",
+  "rep": 1,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 9.1,
+  "variant": "main",
+  "prompt_sha": "d85c1e36",
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 0.8571428571428571,
+    "kind_accuracy": 1.0,
+    "evidence_type_accuracy": 1.0,
+    "evidence_type_pairs": 1,
+    "edge_precision": 0.8333333333333334,
+    "edge_recall": 1.0,
+    "edge_f1": 0.9090909090909091,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 1,
+    "model_nodes": 7,
+    "ref_nodes": 6,
+    "score_model": 25,
+    "score_ref": 25
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": null,
+    "n4": "n3",
+    "n5": "n4",
+    "n6": "n5",
+    "n7": "n6"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Домашние задания в начальной школе не отменять, а ограничить по времени и запретить задания, требующие помощи взрослых",
+        "evidence_type": null,
+        "source_quote": "Но я не согласна с выводом, что её надо отменить совсем."
+      },
+      {
+        "id": "n2",
+        "kind": "counter",
+        "text": "В младших классах домашка почти не влияет на оценки",
+        "evidence_type": null,
+        "source_quote": "в младших классах домашка почти не влияет на оценки"
+      },
+      {
+        "id": "n3",
+        "kind": "evidence",
+        "text": "Обзоры исследований показывают, что домашка почти не влияет на оценки в младших классах (Купер, 2006)",
+        "evidence_type": "expert",
+        "source_quote": "это показывают обзоры исследований (Купер, 2006)"
+      },
+      {
+        "id": "n4",
+        "kind": "claim",
+        "text": "Короткие задания на 15–20 минут приучают ребёнка к самостоятельной работе, полезной в средней школе",
+        "evidence_type": null,
+        "source_quote": "Короткие задания на 15–20 минут приучают ребёнка к самостоятельной работе, а это пригодится в средней школе"
+      },
+      {
+        "id": "n5",
+        "kind": "counter",
+        "text": "Домашка создаёт нагрузку на родителей",
+        "evidence_type": null,
+        "source_quote": "Автор пишет, что домашка — это нагрузка на родителей."
+      },
+      {
+        "id": "n6",
+        "kind": "rebuttal",
+        "text": "Нагрузка возникает только от проектов, которые ребёнок не может сделать сам; такие проекты надо запретить",
+        "evidence_type": null,
+        "source_quote": "Значит, надо запретить такие проекты, а не всю домашку."
+      },
+      {
+        "id": "n7",
+        "kind": "evidence",
+        "text": "Дочь во втором классе делала семейные проекты, по сути их делали родители",
+        "evidence_type": "anecdote",
+        "source_quote": "Моя дочь во втором классе как раз делала такие \"семейные проекты\" — по сути их делали мы с мужем."
+      }
+    ],
+    "edges": [
+      {
+        "source": "n3",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n5",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n5",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Домашние задания в начальной школе не отменять, а ограничить по времени и запретить задания, требующие помощи взрослых",
+        "evidence_type": null,
+        "source_quote": "Но я не согласна с выводом, что её надо отменить совсем."
+      },
+      {
+        "id": "n2",
+        "kind": "counter",
+        "text": "В младших классах домашка почти не влияет на оценки",
+        "evidence_type": null,
+        "source_quote": "в младших классах домашка почти не влияет на оценки"
+      },
+      {
+        "id": "n3",
+        "kind": "evidence",
+        "text": "Обзоры исследований показывают, что домашка почти не влияет на оценки в младших классах (Купер, 2006)",
+        "evidence_type": "expert",
+        "source_quote": "это показывают обзоры исследований (Купер, 2006)"
+      },
+      {
+        "id": "n4",
+        "kind": "claim",
+        "text": "Короткие задания на 15–20 минут приучают ребёнка к самостоятельной работе, полезной в средней школе",
+        "evidence_type": null,
+        "source_quote": "Короткие задания на 15–20 минут приучают ребёнка к самостоятельной работе, а это пригодится в средней школе"
+      },
+      {
+        "id": "n5",
+        "kind": "counter",
+        "text": "Домашка создаёт нагрузку на родителей",
+        "evidence_type": null,
+        "source_quote": "Автор пишет, что домашка — это нагрузка на родителей."
+      },
+      {
+        "id": "n6",
+        "kind": "rebuttal",
+        "text": "Нагрузка возникает только от проектов, которые ребёнок не может сделать сам; такие проекты надо запретить",
+        "evidence_type": null,
+        "source_quote": "Значит, надо запретить такие проекты, а не всю домашку."
+      },
+      {
+        "id": "n7",
+        "kind": "evidence",
+        "text": "Дочь во втором классе делала семейные проекты, по сути их делали родители",
+        "evidence_type": "anecdote",
+        "source_quote": "Моя дочь во втором классе как раз делала такие \"семейные проекты\" — по сути их делали мы с мужем."
+      }
+    ],
+    "edges": [
+      {
+        "source": "n3",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n5",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n5",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0010747,
+    "judge": 0.00574
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2142,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2142,
+          "model": null,
+          "output_tokens": 1721,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 1721,
+      "output_tokens_details": {
+        "thinking_tokens": 905
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2130,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2130,
+          "model": null,
+          "output_tokens": 148,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 148,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

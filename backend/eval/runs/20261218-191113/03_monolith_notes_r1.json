@@ -1,0 +1,275 @@
+{
+  "case": "03_monolith_notes",
+  "rep": 1,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 11.1,
+  "variant": "main",
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 0.8571428571428571,
+    "kind_accuracy": 0.8333333333333334,
+    "evidence_type_accuracy": 1.0,
+    "evidence_type_pairs": 1,
+    "edge_precision": 0.6666666666666666,
+    "edge_recall": 0.8,
+    "edge_f1": 0.7272727272727272,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 0,
+    "model_nodes": 7,
+    "ref_nodes": 6,
+    "score_model": 59,
+    "score_ref": 38
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": "n3",
+    "n4": null,
+    "n5": "n4",
+    "n6": "n5",
+    "n7": "n6"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Монолит с чёткими модулями для курсового сервиса",
+        "evidence_type": null,
+        "source_quote": "вывод: монолит, но с чёткими модулями"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Команда из 3 человек и срок 10 недель",
+        "evidence_type": null,
+        "source_quote": "нас 3 человека, срок 10 недель"
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Микросервисы требуют отдельного деплоя, сети и трассировки",
+        "evidence_type": null,
+        "source_quote": "микросервисы = отдельный деплой, сеть, трассировка"
+      },
+      {
+        "id": "n4",
+        "kind": "claim",
+        "text": "На инфраструктуру микросервисов может уйти половина времени",
+        "evidence_type": null,
+        "source_quote": "на это уйдёт половина времени?"
+      },
+      {
+        "id": "n5",
+        "kind": "evidence",
+        "text": "Преподаватель: микросервисы оправданы, когда команд несколько",
+        "evidence_type": "expert",
+        "source_quote": "микросервисы оправданы когда команд несколько"
+      },
+      {
+        "id": "n6",
+        "kind": "counter",
+        "text": "Микросервисы смотрятся круче в резюме",
+        "evidence_type": null,
+        "source_quote": "в резюме \"микросервисы\" смотрятся круче"
+      },
+      {
+        "id": "n7",
+        "kind": "rebuttal",
+        "text": "Монолит можно потом разрезать по модулям",
+        "evidence_type": null,
+        "source_quote": "монолит потом можно разрезать по модулям"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n6",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Монолит с чёткими модулями для курсового сервиса",
+        "evidence_type": null,
+        "source_quote": "вывод: монолит, но с чёткими модулями"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Команда из 3 человек и срок 10 недель",
+        "evidence_type": null,
+        "source_quote": "нас 3 человека, срок 10 недель"
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Микросервисы требуют отдельного деплоя, сети и трассировки",
+        "evidence_type": null,
+        "source_quote": "микросервисы = отдельный деплой, сеть, трассировка"
+      },
+      {
+        "id": "n4",
+        "kind": "claim",
+        "text": "На инфраструктуру микросервисов может уйти половина времени",
+        "evidence_type": null,
+        "source_quote": "на это уйдёт половина времени?"
+      },
+      {
+        "id": "n5",
+        "kind": "evidence",
+        "text": "Преподаватель: микросервисы оправданы, когда команд несколько",
+        "evidence_type": "expert",
+        "source_quote": "микросервисы оправданы когда команд несколько"
+      },
+      {
+        "id": "n6",
+        "kind": "counter",
+        "text": "Микросервисы смотрятся круче в резюме",
+        "evidence_type": null,
+        "source_quote": "в резюме \"микросервисы\" смотрятся круче"
+      },
+      {
+        "id": "n7",
+        "kind": "rebuttal",
+        "text": "Монолит можно потом разрезать по модулям",
+        "evidence_type": null,
+        "source_quote": "монолит потом можно разрезать по модулям"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n6",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.001305,
+    "judge": 0.005124
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1790,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1790,
+          "model": null,
+          "output_tokens": 2252,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 2252,
+      "output_tokens_details": {
+        "thinking_tokens": 1586
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1822,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1822,
+          "model": null,
+          "output_tokens": 148,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 148,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "prompt_sha": "f707979e"
+}

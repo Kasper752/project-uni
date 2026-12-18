@@ -1,0 +1,375 @@
+{
+  "case": "01_uniform_chat",
+  "rep": 2,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 11.0,
+  "variant": "main",
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 0.7272727272727273,
+    "kind_accuracy": 1.0,
+    "evidence_type_accuracy": 1.0,
+    "evidence_type_pairs": 1,
+    "edge_precision": 0.4,
+    "edge_recall": 0.5714285714285714,
+    "edge_f1": 0.47058823529411764,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 2,
+    "model_nodes": 11,
+    "ref_nodes": 8,
+    "score_model": 40,
+    "score_ref": 51
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": null,
+    "n4": "n3",
+    "n5": "n4",
+    "n6": "n5",
+    "n7": "n6",
+    "n8": "n7",
+    "n9": null,
+    "n10": "n8",
+    "n11": null
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Школьную форму нужно вернуть",
+        "evidence_type": null,
+        "source_quote": "форму надо вернуть"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Когда все одеты одинаково, никто не меряется шмотками",
+        "evidence_type": null,
+        "source_quote": "когда все одеты одинаково, никто не меряется шмотками"
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Форма снизит травлю",
+        "evidence_type": null,
+        "source_quote": "меньше травли"
+      },
+      {
+        "id": "n4",
+        "kind": "counter",
+        "text": "Травлю формой не остановишь, найдут повод: телефон, кроссовки, причёска",
+        "evidence_type": null,
+        "source_quote": "травлю формой не остановишь, найдут к чему придраться — телефон, кроссовки, причёска"
+      },
+      {
+        "id": "n5",
+        "kind": "rebuttal",
+        "text": "Хотя бы один повод для травли станет меньше",
+        "evidence_type": null,
+        "source_quote": "ну так хотя бы один повод меньше"
+      },
+      {
+        "id": "n6",
+        "kind": "evidence",
+        "text": "В гимназии сестры ввели форму, классная говорит, что конфликтов стало меньше",
+        "evidence_type": "anecdote",
+        "source_quote": "в гимназии у моей сестры ввели форму и классная говорит что конфликтов стало заметно меньше"
+      },
+      {
+        "id": "n7",
+        "kind": "counter",
+        "text": "Классная скажет что угодно, лишь бы директор был доволен",
+        "evidence_type": null,
+        "source_quote": "классная скажет что угодно, лишь бы директор был доволен"
+      },
+      {
+        "id": "n8",
+        "kind": "counter",
+        "text": "Комплект стоит около восьми тысяч, у многих двое-трое детей",
+        "evidence_type": null,
+        "source_quote": "комплект стоит тысяч восемь, у многих по двое-трое детей"
+      },
+      {
+        "id": "n9",
+        "kind": "evidence",
+        "text": "Комплект формы стоит около восьми тысяч рублей",
+        "evidence_type": "data",
+        "source_quote": "комплект стоит тысяч восемь"
+      },
+      {
+        "id": "n10",
+        "kind": "rebuttal",
+        "text": "Школа выдаёт форму малоимущим бесплатно",
+        "evidence_type": null,
+        "source_quote": "школа выдаёт форму бесплатно малоимущим"
+      },
+      {
+        "id": "n11",
+        "kind": "evidence",
+        "text": "Лицей на Садовой выдаёт форму бесплатно малоимущим",
+        "evidence_type": "example",
+        "source_quote": "можно сделать как в лицее на Садовой"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n3",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n3",
+        "kind": "attacks"
+      },
+      {
+        "source": "n5",
+        "target": "n4",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n3",
+        "kind": "supports"
+      },
+      {
+        "source": "n7",
+        "target": "n6",
+        "kind": "attacks"
+      },
+      {
+        "source": "n8",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n9",
+        "target": "n8",
+        "kind": "supports"
+      },
+      {
+        "source": "n10",
+        "target": "n8",
+        "kind": "attacks"
+      },
+      {
+        "source": "n11",
+        "target": "n10",
+        "kind": "supports"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Школьную форму нужно вернуть",
+        "evidence_type": null,
+        "source_quote": "форму надо вернуть"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Когда все одеты одинаково, никто не меряется шмотками",
+        "evidence_type": null,
+        "source_quote": "когда все одеты одинаково, никто не меряется шмотками"
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Форма снизит травлю",
+        "evidence_type": null,
+        "source_quote": "меньше травли"
+      },
+      {
+        "id": "n4",
+        "kind": "counter",
+        "text": "Травлю формой не остановишь, найдут повод: телефон, кроссовки, причёска",
+        "evidence_type": null,
+        "source_quote": "травлю формой не остановишь, найдут к чему придраться — телефон, кроссовки, причёска"
+      },
+      {
+        "id": "n5",
+        "kind": "rebuttal",
+        "text": "Хотя бы один повод для травли станет меньше",
+        "evidence_type": null,
+        "source_quote": "ну так хотя бы один повод меньше"
+      },
+      {
+        "id": "n6",
+        "kind": "evidence",
+        "text": "В гимназии сестры ввели форму, классная говорит, что конфликтов стало меньше",
+        "evidence_type": "anecdote",
+        "source_quote": "в гимназии у моей сестры ввели форму и классная говорит что конфликтов стало заметно меньше"
+      },
+      {
+        "id": "n7",
+        "kind": "counter",
+        "text": "Классная скажет что угодно, лишь бы директор был доволен",
+        "evidence_type": null,
+        "source_quote": "классная скажет что угодно, лишь бы директор был доволен"
+      },
+      {
+        "id": "n8",
+        "kind": "counter",
+        "text": "Комплект стоит около восьми тысяч, у многих двое-трое детей",
+        "evidence_type": null,
+        "source_quote": "комплект стоит тысяч восемь, у многих по двое-трое детей"
+      },
+      {
+        "id": "n9",
+        "kind": "evidence",
+        "text": "Комплект формы стоит около восьми тысяч рублей",
+        "evidence_type": "data",
+        "source_quote": "комплект стоит тысяч восемь"
+      },
+      {
+        "id": "n10",
+        "kind": "rebuttal",
+        "text": "Школа выдаёт форму малоимущим бесплатно",
+        "evidence_type": null,
+        "source_quote": "школа выдаёт форму бесплатно малоимущим"
+      },
+      {
+        "id": "n11",
+        "kind": "evidence",
+        "text": "Лицей на Садовой выдаёт форму бесплатно малоимущим",
+        "evidence_type": "example",
+        "source_quote": "можно сделать как в лицее на Садовой"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n3",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n3",
+        "kind": "attacks"
+      },
+      {
+        "source": "n5",
+        "target": "n4",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n3",
+        "kind": "supports"
+      },
+      {
+        "source": "n7",
+        "target": "n6",
+        "kind": "attacks"
+      },
+      {
+        "source": "n8",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n9",
+        "target": "n8",
+        "kind": "supports"
+      },
+      {
+        "source": "n10",
+        "target": "n8",
+        "kind": "attacks"
+      },
+      {
+        "source": "n11",
+        "target": "n10",
+        "kind": "supports"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0012904000000000001,
+    "judge": 0.006882
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1859,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1859,
+          "model": null,
+          "output_tokens": 2209,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 2209,
+      "output_tokens_details": {
+        "thinking_tokens": 1182
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2331,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2331,
+          "model": null,
+          "output_tokens": 222,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 222,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "prompt_sha": "f707979e"
+}

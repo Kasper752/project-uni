@@ -1,0 +1,107 @@
+{
+  "case_id": "01_uniform_chat",
+  "status": "approved",
+  "notes": "Тезис — позиция Лизы, открывающая спор. n5: «классная говорит» — anecdote или expert (решить).",
+  "nodes": [
+    {
+      "id": "n1",
+      "kind": "thesis",
+      "text": "Школьную форму надо вернуть",
+      "evidence_type": null,
+      "source_quote": "форму надо вернуть"
+    },
+    {
+      "id": "n2",
+      "kind": "claim",
+      "text": "При одинаковой одежде никто не меряется вещами, меньше травли",
+      "evidence_type": null,
+      "source_quote": "никто не меряется шмотками, меньше травли"
+    },
+    {
+      "id": "n3",
+      "kind": "counter",
+      "text": "Форма травлю не остановит: найдут другой повод",
+      "evidence_type": null,
+      "source_quote": "травлю формой не остановишь"
+    },
+    {
+      "id": "n4",
+      "kind": "rebuttal",
+      "text": "Форма убирает хотя бы один повод для травли",
+      "evidence_type": null,
+      "source_quote": "хотя бы один повод меньше"
+    },
+    {
+      "id": "n5",
+      "kind": "evidence",
+      "text": "В гимназии сестры после введения формы конфликтов стало меньше (слова классной)",
+      "evidence_type": "anecdote",
+      "source_quote": "конфликтов стало заметно меньше",
+      "alt_evidence_types": [
+        "expert",
+        "example"
+      ]
+    },
+    {
+      "id": "n6",
+      "kind": "counter",
+      "text": "Классной нельзя верить: она угождает директору",
+      "evidence_type": null,
+      "source_quote": "классная скажет что угодно, лишь бы директор был доволен"
+    },
+    {
+      "id": "n7",
+      "kind": "counter",
+      "text": "Форма дорогая: комплект около 8 тысяч, у многих по несколько детей",
+      "evidence_type": null,
+      "source_quote": "комплект стоит тысяч восемь"
+    },
+    {
+      "id": "n8",
+      "kind": "rebuttal",
+      "text": "Школа может выдавать форму бесплатно малоимущим, как лицей на Садовой",
+      "evidence_type": null,
+      "source_quote": "школа выдаёт форму бесплатно малоимущим"
+    }
+  ],
+  "edges": [
+    {
+      "source": "n2",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n3",
+      "target": "n2",
+      "kind": "attacks"
+    },
+    {
+      "source": "n4",
+      "target": "n3",
+      "kind": "attacks"
+    },
+    {
+      "source": "n5",
+      "target": "n2",
+      "kind": "supports",
+      "alt_targets": [
+        "n4"
+      ]
+    },
+    {
+      "source": "n6",
+      "target": "n5",
+      "kind": "attacks"
+    },
+    {
+      "source": "n7",
+      "target": "n1",
+      "kind": "attacks"
+    },
+    {
+      "source": "n8",
+      "target": "n7",
+      "kind": "attacks"
+    }
+  ]
+}

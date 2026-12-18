@@ -1,0 +1,71 @@
+{
+  "case_id": "08_four_day_week",
+  "status": "approved",
+  "notes": "Довод про продуктивность повторён трижды (Марина ×2, Сергей) — в эталоне один узел. Условие Игоря про −10% продаж — не узел.",
+  "nodes": [
+    {
+      "id": "n1",
+      "kind": "thesis",
+      "text": "Попробовать четырёхдневную неделю на квартал",
+      "evidence_type": null,
+      "source_quote": "попробовать четыре рабочих дня на квартал"
+    },
+    {
+      "id": "n2",
+      "kind": "claim",
+      "text": "Отдохнувшие сотрудники работают продуктивнее",
+      "evidence_type": null,
+      "source_quote": "Люди отдохнут и будут работать продуктивнее"
+    },
+    {
+      "id": "n3",
+      "kind": "evidence",
+      "text": "В исландском эксперименте производительность не упала, у многих выросла",
+      "evidence_type": "analogy",
+      "source_quote": "в исландском эксперименте производительность не упала",
+      "alt_evidence_types": [
+        "data",
+        "example"
+      ]
+    },
+    {
+      "id": "n4",
+      "kind": "counter",
+      "text": "Поддержка клиентов должна работать пять дней",
+      "evidence_type": null,
+      "source_quote": "поддержка должна работать пять дней"
+    },
+    {
+      "id": "n5",
+      "kind": "rebuttal",
+      "text": "Поддержку можно перевести на смены",
+      "evidence_type": null,
+      "source_quote": "поддержку можно поставить по сменам"
+    }
+  ],
+  "edges": [
+    {
+      "source": "n2",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n3",
+      "target": "n2",
+      "kind": "supports",
+      "alt_targets": [
+        "n1"
+      ]
+    },
+    {
+      "source": "n4",
+      "target": "n1",
+      "kind": "attacks"
+    },
+    {
+      "source": "n5",
+      "target": "n4",
+      "kind": "attacks"
+    }
+  ]
+}

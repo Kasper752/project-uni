@@ -1,0 +1,350 @@
+{
+  "case": "12_long_meeting",
+  "rep": 2,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 14.9,
+  "variant": "main",
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 1.0,
+    "kind_accuracy": 1.0,
+    "evidence_type_accuracy": 1.0,
+    "evidence_type_pairs": 1,
+    "edge_precision": 1.0,
+    "edge_recall": 1.0,
+    "edge_f1": 1.0,
+    "quote_verbatim": 0.9,
+    "one_thesis": true,
+    "invented_evidence": 0,
+    "model_nodes": 10,
+    "ref_nodes": 10,
+    "score_model": 20,
+    "score_ref": 20
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": "n3",
+    "n4": "n4",
+    "n5": "n5",
+    "n6": "n6",
+    "n7": "n7",
+    "n8": "n8",
+    "n9": "n9",
+    "n10": "n10"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Делаем веб-версию как PWA, обёртку под Android — если останется время",
+        "evidence_type": null,
+        "source_quote": "веб-версия как PWA, а если останется время — обёртка под Android"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Преподавателю проще открыть ссылку, чем ставить apk",
+        "evidence_type": null,
+        "source_quote": "ему проще открыть ссылку, чем ставить apk"
+      },
+      {
+        "id": "n3",
+        "kind": "counter",
+        "text": "Мобильное приложение даёт камеру и пуш-уведомления, без них приложение о лекарствах бесполезно",
+        "evidence_type": null,
+        "source_quote": "мобилка — это камера, пуш-уведомления, а у нас приложение про напоминания о лекарствах"
+      },
+      {
+        "id": "n4",
+        "kind": "rebuttal",
+        "text": "В браузере тоже есть пуш-уведомления, PWA их поддерживает",
+        "evidence_type": null,
+        "source_quote": "в браузере тоже есть пуш-уведомления, PWA их поддерживает"
+      },
+      {
+        "id": "n5",
+        "kind": "counter",
+        "text": "На айфоне веб-пуши работают только если добавить сайт на главный экран, это делают не все",
+        "evidence_type": null,
+        "source_quote": "на айфоне веб-пуши работают только если добавить сайт на главный экран, большинство так не сделает"
+      },
+      {
+        "id": "n6",
+        "kind": "claim",
+        "text": "Никто в команде не писал на Kotlin или Swift, а React знают трое",
+        "evidence_type": null,
+        "source_quote": "никто из нас не писал на Kotlin или Swift, а React знают трое"
+      },
+      {
+        "id": "n7",
+        "kind": "counter",
+        "text": "React Native — это тот же React",
+        "evidence_type": null,
+        "source_quote": "React Native, тот же React"
+      },
+      {
+        "id": "n8",
+        "kind": "rebuttal",
+        "text": "React Native всё равно требует сборки, эмуляторов и подписей",
+        "evidence_type": null,
+        "source_quote": "React Native — это всё равно сборка, эмуляторы, подписи"
+      },
+      {
+        "id": "n9",
+        "kind": "evidence",
+        "text": "В прошлом семестре на сборку ушло две недели",
+        "evidence_type": "anecdote",
+        "source_quote": "мы в прошлом семестре на сборку убили две недели"
+      },
+      {
+        "id": "n10",
+        "kind": "counter",
+        "text": "Тот опыт был на Flutter, поэтому сравнивать нельзя",
+        "evidence_type": null,
+        "source_quote": "это было на Flutter, не сравнивай"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n4",
+        "target": "n3",
+        "kind": "attacks"
+      },
+      {
+        "source": "n5",
+        "target": "n4",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n7",
+        "target": "n6",
+        "kind": "attacks"
+      },
+      {
+        "source": "n8",
+        "target": "n7",
+        "kind": "attacks"
+      },
+      {
+        "source": "n9",
+        "target": "n8",
+        "kind": "supports"
+      },
+      {
+        "source": "n10",
+        "target": "n9",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Делаем веб-версию как PWA, обёртку под Android — если останется время",
+        "evidence_type": null,
+        "source_quote": "веб-версия как PWA, а если останется время — обёртка под Android"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Преподавателю проще открыть ссылку, чем ставить apk",
+        "evidence_type": null,
+        "source_quote": "ему проще открыть ссылку, чем ставить apk"
+      },
+      {
+        "id": "n3",
+        "kind": "counter",
+        "text": "Мобильное приложение даёт камеру и пуш-уведомления, без них приложение о лекарствах бесполезно",
+        "evidence_type": null,
+        "source_quote": "мобилка — это камера, пуш-уведомления, а у нас приложение про напоминания о лекарствах"
+      },
+      {
+        "id": "n4",
+        "kind": "rebuttal",
+        "text": "В браузере тоже есть пуш-уведомления, PWA их поддерживает",
+        "evidence_type": null,
+        "source_quote": "в браузере тоже есть пуш-уведомления, PWA их поддерживает"
+      },
+      {
+        "id": "n5",
+        "kind": "counter",
+        "text": "На айфоне веб-пуши работают только если добавить сайт на главный экран, это делают не все",
+        "evidence_type": null,
+        "source_quote": "на айфоне веб-пуши работают только если добавить сайт на главный экран, большинство так не сделает"
+      },
+      {
+        "id": "n6",
+        "kind": "claim",
+        "text": "Никто в команде не писал на Kotlin или Swift, а React знают трое",
+        "evidence_type": null,
+        "source_quote": "никто из нас не писал на Kotlin или Swift, а React знают трое"
+      },
+      {
+        "id": "n7",
+        "kind": "counter",
+        "text": "React Native — это тот же React",
+        "evidence_type": null,
+        "source_quote": "React Native, тот же React"
+      },
+      {
+        "id": "n8",
+        "kind": "rebuttal",
+        "text": "React Native всё равно требует сборки, эмуляторов и подписей",
+        "evidence_type": null,
+        "source_quote": "React Native — это всё равно сборка, эмуляторы, подписи"
+      },
+      {
+        "id": "n9",
+        "kind": "evidence",
+        "text": "В прошлом семестре на сборку ушло две недели",
+        "evidence_type": "anecdote",
+        "source_quote": "мы в прошлом семестре на сборку убили две недели"
+      },
+      {
+        "id": "n10",
+        "kind": "counter",
+        "text": "Тот опыт был на Flutter, поэтому сравнивать нельзя",
+        "evidence_type": null,
+        "source_quote": "это было на Flutter, не сравнивай"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n4",
+        "target": "n3",
+        "kind": "attacks"
+      },
+      {
+        "source": "n5",
+        "target": "n4",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n7",
+        "target": "n6",
+        "kind": "attacks"
+      },
+      {
+        "source": "n8",
+        "target": "n7",
+        "kind": "attacks"
+      },
+      {
+        "source": "n9",
+        "target": "n8",
+        "kind": "supports"
+      },
+      {
+        "source": "n10",
+        "target": "n9",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0017718,
+    "judge": 0.007662
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2153,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2153,
+          "model": null,
+          "output_tokens": 3113,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 3113,
+      "output_tokens_details": {
+        "thinking_tokens": 2123
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2776,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2776,
+          "model": null,
+          "output_tokens": 211,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 211,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "prompt_sha": "f707979e"
+}

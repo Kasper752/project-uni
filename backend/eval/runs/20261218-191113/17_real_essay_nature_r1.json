@@ -1,0 +1,325 @@
+{
+  "case": "17_real_essay_nature",
+  "rep": 1,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 13.5,
+  "variant": "main",
+  "metrics": {
+    "node_recall": 0.8333333333333334,
+    "node_precision": 0.5555555555555556,
+    "kind_accuracy": 0.8,
+    "evidence_type_accuracy": 1.0,
+    "evidence_type_pairs": 1,
+    "edge_precision": 0.25,
+    "edge_recall": 0.4,
+    "edge_f1": 0.3076923076923077,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 1,
+    "model_nodes": 9,
+    "ref_nodes": 6,
+    "score_model": 69,
+    "score_ref": 80
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": "n3",
+    "n4": "n4",
+    "n5": null,
+    "n6": null,
+    "n7": null,
+    "n8": "n6",
+    "n9": null
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Быть в гармонии с природой — значит быть чуточку экологичнее и бережливее",
+        "evidence_type": null,
+        "source_quote": "«быть в гармонии с природой» это быть чуточку экологичнее и бережливее"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Быть в гармонии с природой — не шуметь, не обижать животных, не ломать их домики и не оставлять мусор",
+        "evidence_type": null,
+        "source_quote": "быть в гармонии с природой это не шуметь, не обижать животных и не ломать их домики, а самое главное не оставлять за собой мусор"
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Люди в наше время не соблюдают эти правила: шумят и оставляют мусор",
+        "evidence_type": null,
+        "source_quote": "А люди в наше время не соблюдают эти правила, шумят и оставляют за собой мусор"
+      },
+      {
+        "id": "n4",
+        "kind": "claim",
+        "text": "Астафьев в «Хвостике» показывает равнодушие людей к природе и отсутствие гармонии с ней",
+        "evidence_type": null,
+        "source_quote": "Это произведение о равнодушном поведении людей к природе"
+      },
+      {
+        "id": "n5",
+        "kind": "evidence",
+        "text": "Овсянский полуостров после строительства ГЭС стал местом отдыха людей от повседневных забот",
+        "evidence_type": "example",
+        "source_quote": "Когда-то Овсянский полуостров был островом, но из за того, что люди построили гидроэлектростанцию он стал местом отдыха людей от повседневных забот"
+      },
+      {
+        "id": "n6",
+        "kind": "claim",
+        "text": "Людям было без разницы, что они оставляют за собой мусор",
+        "evidence_type": null,
+        "source_quote": "Поэтому людям было без разницы на то ,что они оставляют за собой мусор"
+      },
+      {
+        "id": "n7",
+        "kind": "claim",
+        "text": "В рассказе Габбовой ребята были в гармонии с природой, ходили в походы и наслаждались ею",
+        "evidence_type": null,
+        "source_quote": "там ребята ежегодно ходили в походы, наслаждались и были в гармонии с природой"
+      },
+      {
+        "id": "n8",
+        "kind": "evidence",
+        "text": "Ребята в рассказе Габбовой всё за собой убирали",
+        "evidence_type": "example",
+        "source_quote": "ребята все за собой убирали"
+      },
+      {
+        "id": "n9",
+        "kind": "claim",
+        "text": "Для ребят природа была местом спокойствия и душевных посиделок, а не местом, где можно оставить грязь",
+        "evidence_type": null,
+        "source_quote": "а была местом для спокойствия и душевных посиделок"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n4",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n6",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n4",
+        "kind": "supports"
+      },
+      {
+        "source": "n7",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n8",
+        "target": "n7",
+        "kind": "supports"
+      },
+      {
+        "source": "n9",
+        "target": "n7",
+        "kind": "supports"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Быть в гармонии с природой — значит быть чуточку экологичнее и бережливее",
+        "evidence_type": null,
+        "source_quote": "«быть в гармонии с природой» это быть чуточку экологичнее и бережливее"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Быть в гармонии с природой — не шуметь, не обижать животных, не ломать их домики и не оставлять мусор",
+        "evidence_type": null,
+        "source_quote": "быть в гармонии с природой это не шуметь, не обижать животных и не ломать их домики, а самое главное не оставлять за собой мусор"
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Люди в наше время не соблюдают эти правила: шумят и оставляют мусор",
+        "evidence_type": null,
+        "source_quote": "А люди в наше время не соблюдают эти правила, шумят и оставляют за собой мусор"
+      },
+      {
+        "id": "n4",
+        "kind": "claim",
+        "text": "Астафьев в «Хвостике» показывает равнодушие людей к природе и отсутствие гармонии с ней",
+        "evidence_type": null,
+        "source_quote": "Это произведение о равнодушном поведении людей к природе"
+      },
+      {
+        "id": "n5",
+        "kind": "evidence",
+        "text": "Овсянский полуостров после строительства ГЭС стал местом отдыха людей от повседневных забот",
+        "evidence_type": "example",
+        "source_quote": "Когда-то Овсянский полуостров был островом, но из за того, что люди построили гидроэлектростанцию он стал местом отдыха людей от повседневных забот"
+      },
+      {
+        "id": "n6",
+        "kind": "claim",
+        "text": "Людям было без разницы, что они оставляют за собой мусор",
+        "evidence_type": null,
+        "source_quote": "Поэтому людям было без разницы на то ,что они оставляют за собой мусор"
+      },
+      {
+        "id": "n7",
+        "kind": "claim",
+        "text": "В рассказе Габбовой ребята были в гармонии с природой, ходили в походы и наслаждались ею",
+        "evidence_type": null,
+        "source_quote": "там ребята ежегодно ходили в походы, наслаждались и были в гармонии с природой"
+      },
+      {
+        "id": "n8",
+        "kind": "evidence",
+        "text": "Ребята в рассказе Габбовой всё за собой убирали",
+        "evidence_type": "example",
+        "source_quote": "ребята все за собой убирали"
+      },
+      {
+        "id": "n9",
+        "kind": "claim",
+        "text": "Для ребят природа была местом спокойствия и душевных посиделок, а не местом, где можно оставить грязь",
+        "evidence_type": null,
+        "source_quote": "а была местом для спокойствия и душевных посиделок"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n4",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n6",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n4",
+        "kind": "supports"
+      },
+      {
+        "source": "n7",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n8",
+        "target": "n7",
+        "kind": "supports"
+      },
+      {
+        "source": "n9",
+        "target": "n7",
+        "kind": "supports"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.001611,
+    "judge": 0.007302
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2220,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2220,
+          "model": null,
+          "output_tokens": 2778,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 2778,
+      "output_tokens_details": {
+        "thinking_tokens": 1695
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2756,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2756,
+          "model": null,
+          "output_tokens": 179,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 179,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "prompt_sha": "f707979e"
+}

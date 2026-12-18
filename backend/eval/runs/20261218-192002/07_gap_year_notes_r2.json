@@ -1,0 +1,325 @@
+{
+  "case": "07_gap_year_notes",
+  "rep": 2,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 11.5,
+  "variant": "main",
+  "prompt_sha": "d85c1e36",
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 0.8888888888888888,
+    "kind_accuracy": 1.0,
+    "evidence_type_accuracy": 1.0,
+    "evidence_type_pairs": 2,
+    "edge_precision": 0.75,
+    "edge_recall": 0.8571428571428571,
+    "edge_f1": 0.7999999999999999,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 1,
+    "model_nodes": 9,
+    "ref_nodes": 8,
+    "score_model": 64,
+    "score_ref": 53
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": "n3",
+    "n4": "n5",
+    "n5": "n6",
+    "n6": "n7",
+    "n7": "n4",
+    "n8": "n8",
+    "n9": null
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Стоит взять академический отпуск",
+        "evidence_type": null,
+        "source_quote": "академ?"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Выгорела к концу второго курса, на парах не соображаю",
+        "evidence_type": null,
+        "source_quote": "выгорела к концу второго курса, на парах вообще не соображаю"
+      },
+      {
+        "id": "n3",
+        "kind": "counter",
+        "text": "Потеряю стипендию, восстановят только со следующей сессии",
+        "evidence_type": null,
+        "source_quote": "стипендию потеряю, восстановят её только со следующей сессии"
+      },
+      {
+        "id": "n4",
+        "kind": "counter",
+        "text": "Мама против, боится, что не вернусь",
+        "evidence_type": null,
+        "source_quote": "мама против, боится что не вернусь"
+      },
+      {
+        "id": "n5",
+        "kind": "evidence",
+        "text": "В деканате: из академа возвращаются примерно 8 из 10",
+        "evidence_type": "data",
+        "source_quote": "в деканате сказали что из академа возвращаются примерно 8 из 10"
+      },
+      {
+        "id": "n6",
+        "kind": "rebuttal",
+        "text": "Можно поработать полгода и накопить деньги",
+        "evidence_type": null,
+        "source_quote": "можно поработать полгода, накопить"
+      },
+      {
+        "id": "n7",
+        "kind": "evidence",
+        "text": "Оля брала академ и вернулась совсем другим человеком",
+        "evidence_type": "anecdote",
+        "source_quote": "Оля брала академ и говорит что вернулась совсем другим человеком"
+      },
+      {
+        "id": "n8",
+        "kind": "claim",
+        "text": "Если тянуть до лета на силе воли, завалю половину экзаменов",
+        "evidence_type": null,
+        "source_quote": "если дотяну до лета на силе воли — завалю половину экзаменов"
+      },
+      {
+        "id": "n9",
+        "kind": "evidence",
+        "text": "Зимой уже завалила половину экзаменов",
+        "evidence_type": "example",
+        "source_quote": "уже так было зимой"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n3",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n8",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n9",
+        "target": "n8",
+        "kind": "supports"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Стоит взять академический отпуск",
+        "evidence_type": null,
+        "source_quote": "академ?"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Выгорела к концу второго курса, на парах не соображаю",
+        "evidence_type": null,
+        "source_quote": "выгорела к концу второго курса, на парах вообще не соображаю"
+      },
+      {
+        "id": "n3",
+        "kind": "counter",
+        "text": "Потеряю стипендию, восстановят только со следующей сессии",
+        "evidence_type": null,
+        "source_quote": "стипендию потеряю, восстановят её только со следующей сессии"
+      },
+      {
+        "id": "n4",
+        "kind": "counter",
+        "text": "Мама против, боится, что не вернусь",
+        "evidence_type": null,
+        "source_quote": "мама против, боится что не вернусь"
+      },
+      {
+        "id": "n5",
+        "kind": "evidence",
+        "text": "В деканате: из академа возвращаются примерно 8 из 10",
+        "evidence_type": "data",
+        "source_quote": "в деканате сказали что из академа возвращаются примерно 8 из 10"
+      },
+      {
+        "id": "n6",
+        "kind": "rebuttal",
+        "text": "Можно поработать полгода и накопить деньги",
+        "evidence_type": null,
+        "source_quote": "можно поработать полгода, накопить"
+      },
+      {
+        "id": "n7",
+        "kind": "evidence",
+        "text": "Оля брала академ и вернулась совсем другим человеком",
+        "evidence_type": "anecdote",
+        "source_quote": "Оля брала академ и говорит что вернулась совсем другим человеком"
+      },
+      {
+        "id": "n8",
+        "kind": "claim",
+        "text": "Если тянуть до лета на силе воли, завалю половину экзаменов",
+        "evidence_type": null,
+        "source_quote": "если дотяну до лета на силе воли — завалю половину экзаменов"
+      },
+      {
+        "id": "n9",
+        "kind": "evidence",
+        "text": "Зимой уже завалила половину экзаменов",
+        "evidence_type": "example",
+        "source_quote": "уже так было зимой"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n3",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n8",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n9",
+        "target": "n8",
+        "kind": "supports"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0013321,
+    "judge": 0.005828
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2001,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2001,
+          "model": null,
+          "output_tokens": 2264,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 2264,
+      "output_tokens_details": {
+        "thinking_tokens": 1414
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1974,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1974,
+          "model": null,
+          "output_tokens": 188,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 188,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

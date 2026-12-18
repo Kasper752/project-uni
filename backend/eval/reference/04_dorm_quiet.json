@@ -1,0 +1,91 @@
+{
+  "case_id": "04_dorm_quiet",
+  "status": "approved",
+  "notes": "n2: 9 жалоб, «сам записывал» — data или anecdote (решить; по текущему промпту «у нас на этаже» тянет на anecdote).",
+  "nodes": [
+    {
+      "id": "n1",
+      "kind": "thesis",
+      "text": "Ввести тихие часы с 23:00 до 7:00",
+      "evidence_type": null,
+      "source_quote": "ввести тихие часы с 23:00 до 7:00"
+    },
+    {
+      "id": "n2",
+      "kind": "evidence",
+      "text": "За прошлый месяц на этаже 9 жалоб на ночной шум",
+      "evidence_type": "data",
+      "source_quote": "за прошлый месяц было 9 жалоб на шум ночью",
+      "alt_evidence_types": [
+        "anecdote"
+      ]
+    },
+    {
+      "id": "n3",
+      "kind": "evidence",
+      "text": "Сосед из-за шума спал по 4 часа и завалил матанализ",
+      "evidence_type": "anecdote",
+      "source_quote": "спал по 4 часа из-за соседей сверху и завалил матанализ"
+    },
+    {
+      "id": "n4",
+      "kind": "counter",
+      "text": "Против будут те, кто работает вечером и приходит поздно",
+      "evidence_type": null,
+      "source_quote": "Против будут те, кто работает вечером и приходит поздно"
+    },
+    {
+      "id": "n5",
+      "kind": "rebuttal",
+      "text": "Речь не про поздний приход, а про громкую музыку и гостей",
+      "evidence_type": null,
+      "source_quote": "речь не про приход, а про громкую музыку и гостей"
+    },
+    {
+      "id": "n6",
+      "kind": "counter",
+      "text": "Правила всё равно никто не соблюдает",
+      "evidence_type": null,
+      "source_quote": "правила всё равно никто не соблюдает"
+    },
+    {
+      "id": "n7",
+      "kind": "rebuttal",
+      "text": "Нужен дежурный по этажу, который записывает нарушителей",
+      "evidence_type": null,
+      "source_quote": "нужен дежурный по этажу, который может записать нарушителя"
+    }
+  ],
+  "edges": [
+    {
+      "source": "n2",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n3",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n4",
+      "target": "n1",
+      "kind": "attacks"
+    },
+    {
+      "source": "n5",
+      "target": "n4",
+      "kind": "attacks"
+    },
+    {
+      "source": "n6",
+      "target": "n1",
+      "kind": "attacks"
+    },
+    {
+      "source": "n7",
+      "target": "n6",
+      "kind": "attacks"
+    }
+  ]
+}

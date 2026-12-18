@@ -1,0 +1,91 @@
+{
+  "case_id": "09_social_media_rant",
+  "status": "approved",
+  "notes": "Ни одного доказательства: любой evidence у модели — выдумка. Возражение про свободу названо мимоходом, но есть.",
+  "nodes": [
+    {
+      "id": "n1",
+      "kind": "thesis",
+      "text": "Соцсети надо запретить до 16 лет",
+      "evidence_type": null,
+      "source_quote": "Соцсети надо запрещать до 16 лет"
+    },
+    {
+      "id": "n2",
+      "kind": "claim",
+      "text": "Подростки в соцсетях деградируют",
+      "evidence_type": null,
+      "source_quote": "Подростки там просто деградируют"
+    },
+    {
+      "id": "n3",
+      "kind": "claim",
+      "text": "Перестают читать книги и разучились нормально разговаривать",
+      "evidence_type": null,
+      "source_quote": "Они перестают читать книги"
+    },
+    {
+      "id": "n4",
+      "kind": "claim",
+      "text": "Ленты специально сделаны, чтобы залипать",
+      "evidence_type": null,
+      "source_quote": "специально сделаны так, чтобы залипать"
+    },
+    {
+      "id": "n5",
+      "kind": "claim",
+      "text": "Родители не справляются, значит должно вмешаться государство",
+      "evidence_type": null,
+      "source_quote": "Родители не справляются"
+    },
+    {
+      "id": "n6",
+      "kind": "counter",
+      "text": "Запрет ограничивает свободу",
+      "evidence_type": null,
+      "source_quote": "Кто говорит про свободу"
+    },
+    {
+      "id": "n7",
+      "kind": "rebuttal",
+      "text": "Свобода не для детей — им и алкоголь не продают",
+      "evidence_type": null,
+      "source_quote": "им и алкоголь не продают"
+    }
+  ],
+  "edges": [
+    {
+      "source": "n2",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n3",
+      "target": "n2",
+      "kind": "supports",
+      "alt_targets": [
+        "n1"
+      ]
+    },
+    {
+      "source": "n4",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n5",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n6",
+      "target": "n1",
+      "kind": "attacks"
+    },
+    {
+      "source": "n7",
+      "target": "n6",
+      "kind": "attacks"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+node_modules/
+dist/
+.DS_Store
+backend/samples/out/
+.env.*
+!.env.example
+# local Claude Code config: absolute paths of this machine
+.claude/

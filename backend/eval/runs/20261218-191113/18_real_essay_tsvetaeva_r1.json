@@ -1,0 +1,275 @@
+{
+  "case": "18_real_essay_tsvetaeva",
+  "rep": 1,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 8.7,
+  "variant": "main",
+  "metrics": {
+    "node_recall": 0.8571428571428571,
+    "node_precision": 0.8571428571428571,
+    "kind_accuracy": 1.0,
+    "evidence_type_accuracy": null,
+    "evidence_type_pairs": 0,
+    "edge_precision": 0.8333333333333334,
+    "edge_recall": 0.8333333333333334,
+    "edge_f1": 0.8333333333333334,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 1,
+    "model_nodes": 7,
+    "ref_nodes": 7,
+    "score_model": 55,
+    "score_ref": 33
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": "n3",
+    "n4": "n4",
+    "n5": "n5",
+    "n6": "n6",
+    "n7": null
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Тема России в поэзии Цветаевой раскрывает многогранный образ родины, природы и народа",
+        "evidence_type": null,
+        "source_quote": "Таким образом, тема России в поэзии Цветаевой раскрывает многогранный образ родины, природы и народа"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "В ранних стихах Цветаева воспевает красоту русской природы",
+        "evidence_type": null,
+        "source_quote": "В ранних стихах Цветаева воспевает красоту русской природы"
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Природа наделена духовным смыслом и связана с благополучием народа",
+        "evidence_type": null,
+        "source_quote": "Она наделяет природу эмоциональным и духовным смыслом, связывая ее с благополучием народа"
+      },
+      {
+        "id": "n4",
+        "kind": "claim",
+        "text": "Образ России символически представлен как страдающая и могущественная мать",
+        "evidence_type": null,
+        "source_quote": "представляясь в виде страдающей и могущественной матери"
+      },
+      {
+        "id": "n5",
+        "kind": "claim",
+        "text": "Цветаева отождествляет себя с образом страдающей матери-родины",
+        "evidence_type": null,
+        "source_quote": "Цветаева отождествляет себя с этим образом"
+      },
+      {
+        "id": "n6",
+        "kind": "claim",
+        "text": "Стихи выразительны и эмоциональны, используют метафоры и аллегории",
+        "evidence_type": null,
+        "source_quote": "Стихи Цветаевой о России отличаются выразительностью и эмоциональностью"
+      },
+      {
+        "id": "n7",
+        "kind": "evidence",
+        "text": "Описаны величественные пейзажи, степи, леса и реки",
+        "evidence_type": "example",
+        "source_quote": "описывая величественные пейзажи, степи, леса и реки"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n7",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n4",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "supports"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Тема России в поэзии Цветаевой раскрывает многогранный образ родины, природы и народа",
+        "evidence_type": null,
+        "source_quote": "Таким образом, тема России в поэзии Цветаевой раскрывает многогранный образ родины, природы и народа"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "В ранних стихах Цветаева воспевает красоту русской природы",
+        "evidence_type": null,
+        "source_quote": "В ранних стихах Цветаева воспевает красоту русской природы"
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Природа наделена духовным смыслом и связана с благополучием народа",
+        "evidence_type": null,
+        "source_quote": "Она наделяет природу эмоциональным и духовным смыслом, связывая ее с благополучием народа"
+      },
+      {
+        "id": "n4",
+        "kind": "claim",
+        "text": "Образ России символически представлен как страдающая и могущественная мать",
+        "evidence_type": null,
+        "source_quote": "представляясь в виде страдающей и могущественной матери"
+      },
+      {
+        "id": "n5",
+        "kind": "claim",
+        "text": "Цветаева отождествляет себя с образом страдающей матери-родины",
+        "evidence_type": null,
+        "source_quote": "Цветаева отождествляет себя с этим образом"
+      },
+      {
+        "id": "n6",
+        "kind": "claim",
+        "text": "Стихи выразительны и эмоциональны, используют метафоры и аллегории",
+        "evidence_type": null,
+        "source_quote": "Стихи Цветаевой о России отличаются выразительностью и эмоциональностью"
+      },
+      {
+        "id": "n7",
+        "kind": "evidence",
+        "text": "Описаны величественные пейзажи, степи, леса и реки",
+        "evidence_type": "example",
+        "source_quote": "описывая величественные пейзажи, степи, леса и реки"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n7",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n4",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "supports"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0011393,
+    "judge": 0.006166
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2073,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2073,
+          "model": null,
+          "output_tokens": 1864,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 1864,
+      "output_tokens_details": {
+        "thinking_tokens": 1161
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2343,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2343,
+          "model": null,
+          "output_tokens": 148,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 148,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "prompt_sha": "f707979e"
+}

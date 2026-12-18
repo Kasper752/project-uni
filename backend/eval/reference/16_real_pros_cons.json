@@ -1,0 +1,31 @@
+{
+  "case_id": "16_real_pros_cons",
+  "status": "approved",
+  "source": "real, anonymized",
+  "notes": "Реальный текст, имена заменены. Вывода нет, только вопрос: тезис берём из формулировки «может» (столбец «за» — доводы, «против» — возражения). Первая строка — мета-комментарий, не узел. Доказательств нет, ответов на возражения нет.",
+  "nodes": [
+    {"id": "n1", "kind": "thesis", "text": "Артём может быть с Викой", "evidence_type": null, "source_quote": "может/не может быть с Викой"},
+    {"id": "n2", "kind": "claim", "text": "Вика красивая", "evidence_type": null, "source_quote": "она красивая"},
+    {"id": "n3", "kind": "claim", "text": "Вика тоже не безразлична к спиртному", "evidence_type": null, "source_quote": "тоже не безразлична к спиртному"},
+    {"id": "n4", "kind": "claim", "text": "Оба любят «Сумерки»", "evidence_type": null, "source_quote": "они оба любят сумерки"},
+    {"id": "n5", "kind": "claim", "text": "Оба переживают из-за бывших", "evidence_type": null, "source_quote": "оба убиваются по бывшим"},
+    {"id": "n6", "kind": "claim", "text": "Обоим нравится кровать Дениса", "evidence_type": null, "source_quote": "им обоим нравятся кровать Дениса"},
+    {"id": "n7", "kind": "counter", "text": "Вике Артём не нравится", "evidence_type": null, "source_quote": "Вике Артём не нравится"},
+    {"id": "n8", "kind": "counter", "text": "Бывший Вики — хороший друг Артёма", "evidence_type": null, "source_quote": "бывший Вики – это хороший друг Артёма"},
+    {"id": "n9", "kind": "counter", "text": "У Вики есть парень", "evidence_type": null, "source_quote": "у Вики есть парень"},
+    {"id": "n10", "kind": "counter", "text": "Вика живёт слишком близко и может съедать всю еду Артёма", "evidence_type": null, "source_quote": "Вика живёт слишком близко и может съедать всю еду у Артёма"},
+    {"id": "n11", "kind": "counter", "text": "Вика нравится ещё двум друзьям Артёма", "evidence_type": null, "source_quote": "Артём знает, что Вика нравится ещё двум его друзьям"}
+  ],
+  "edges": [
+    {"source": "n2", "target": "n1", "kind": "supports"},
+    {"source": "n3", "target": "n1", "kind": "supports"},
+    {"source": "n4", "target": "n1", "kind": "supports"},
+    {"source": "n5", "target": "n1", "kind": "supports"},
+    {"source": "n6", "target": "n1", "kind": "supports"},
+    {"source": "n7", "target": "n1", "kind": "attacks"},
+    {"source": "n8", "target": "n1", "kind": "attacks"},
+    {"source": "n9", "target": "n1", "kind": "attacks"},
+    {"source": "n10", "target": "n1", "kind": "attacks"},
+    {"source": "n11", "target": "n1", "kind": "attacks"}
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "case": "05_bike_lanes",
+  "rep": 2,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 7.3,
+  "variant": "main",
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 1.0,
+    "kind_accuracy": 1.0,
+    "evidence_type_accuracy": 1.0,
+    "evidence_type_pairs": 2,
+    "edge_precision": 1.0,
+    "edge_recall": 1.0,
+    "edge_f1": 1.0,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 0,
+    "model_nodes": 6,
+    "ref_nodes": 6,
+    "score_model": 73,
+    "score_ref": 73
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": "n3",
+    "n4": "n4",
+    "n5": "n5",
+    "n6": "n6"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Велодорожку по улице Бривибас надо делать, даже ценой одной полосы для машин",
+        "evidence_type": null,
+        "source_quote": "велодорожку надо делать, даже ценой одной полосы для машин"
+      },
+      {
+        "id": "n2",
+        "kind": "evidence",
+        "text": "В Копенгагене после похожих дорожек доля велосипедистов выросла в разы",
+        "evidence_type": "analogy",
+        "source_quote": "в Копенгагене после похожих дорожек доля велосипедистов выросла в разы — у нас может сработать так же"
+      },
+      {
+        "id": "n3",
+        "kind": "evidence",
+        "text": "Летом 2025 года на счётчике на мосту в среднем 3100 велосипедистов в день, на 40% больше, чем в 2023",
+        "evidence_type": "data",
+        "source_quote": "по счётчику на мосту за лето 2025 — в среднем 3100 велосипедистов в день, на 40% больше чем в 2023"
+      },
+      {
+        "id": "n4",
+        "kind": "counter",
+        "text": "Водители скажут, что будут пробки",
+        "evidence_type": null,
+        "source_quote": "водители скажут что будут пробки"
+      },
+      {
+        "id": "n5",
+        "kind": "rebuttal",
+        "text": "По данным думы машин в час пик на участке меньше, чем на соседних улицах, полосы загружены на 60%",
+        "evidence_type": null,
+        "source_quote": "но по данным той же думы машин на этом участке в час пик меньше, чем на соседних улицах, полосы загружены на 60%"
+      },
+      {
+        "id": "n6",
+        "kind": "counter",
+        "text": "Торговцы боятся потерять клиентов, которые приезжают на машинах",
+        "evidence_type": null,
+        "source_quote": "торговцы боятся потерять клиентов на машинах"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n5",
+        "target": "n4",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Велодорожку по улице Бривибас надо делать, даже ценой одной полосы для машин",
+        "evidence_type": null,
+        "source_quote": "велодорожку надо делать, даже ценой одной полосы для машин"
+      },
+      {
+        "id": "n2",
+        "kind": "evidence",
+        "text": "В Копенгагене после похожих дорожек доля велосипедистов выросла в разы",
+        "evidence_type": "analogy",
+        "source_quote": "в Копенгагене после похожих дорожек доля велосипедистов выросла в разы — у нас может сработать так же"
+      },
+      {
+        "id": "n3",
+        "kind": "evidence",
+        "text": "Летом 2025 года на счётчике на мосту в среднем 3100 велосипедистов в день, на 40% больше, чем в 2023",
+        "evidence_type": "data",
+        "source_quote": "по счётчику на мосту за лето 2025 — в среднем 3100 велосипедистов в день, на 40% больше чем в 2023"
+      },
+      {
+        "id": "n4",
+        "kind": "counter",
+        "text": "Водители скажут, что будут пробки",
+        "evidence_type": null,
+        "source_quote": "водители скажут что будут пробки"
+      },
+      {
+        "id": "n5",
+        "kind": "rebuttal",
+        "text": "По данным думы машин в час пик на участке меньше, чем на соседних улицах, полосы загружены на 60%",
+        "evidence_type": null,
+        "source_quote": "но по данным той же думы машин на этом участке в час пик меньше, чем на соседних улицах, полосы загружены на 60%"
+      },
+      {
+        "id": "n6",
+        "kind": "counter",
+        "text": "Торговцы боятся потерять клиентов, которые приезжают на машинах",
+        "evidence_type": null,
+        "source_quote": "торговцы боятся потерять клиентов на машинах"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n5",
+        "target": "n4",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0008882,
+    "judge": 0.005278
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1822,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1822,
+          "model": null,
+          "output_tokens": 1412,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 1412,
+      "output_tokens_details": {
+        "thinking_tokens": 729
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1984,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1984,
+          "model": null,
+          "output_tokens": 131,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 131,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "prompt_sha": "f707979e"
+}

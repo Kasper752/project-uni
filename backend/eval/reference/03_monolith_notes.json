@@ -1,0 +1,83 @@
+{
+  "case_id": "03_monolith_notes",
+  "status": "approved",
+  "notes": "todo про Render — не узел. «3 человека, 10 недель» — факт о ситуации: claim, допустимо evidence.",
+  "nodes": [
+    {
+      "id": "n1",
+      "kind": "thesis",
+      "text": "Делать монолит с чёткими модулями",
+      "evidence_type": null,
+      "source_quote": "монолит, но с чёткими модулями"
+    },
+    {
+      "id": "n2",
+      "kind": "claim",
+      "text": "Команда маленькая (3 человека) и срок короткий (10 недель)",
+      "evidence_type": null,
+      "source_quote": "нас 3 человека, срок 10 недель",
+      "alt_kinds": [
+        "evidence"
+      ],
+      "alt_evidence_types": [
+        "data",
+        "example"
+      ]
+    },
+    {
+      "id": "n3",
+      "kind": "claim",
+      "text": "Микросервисы требуют отдельного деплоя, сети и трассировки — это съест много времени",
+      "evidence_type": null,
+      "source_quote": "микросервисы = отдельный деплой, сеть, трассировка"
+    },
+    {
+      "id": "n4",
+      "kind": "evidence",
+      "text": "Преподаватель: микросервисы оправданы, когда команд несколько",
+      "evidence_type": "expert",
+      "source_quote": "микросервисы оправданы когда команд несколько"
+    },
+    {
+      "id": "n5",
+      "kind": "counter",
+      "text": "Микросервисы лучше смотрятся в резюме",
+      "evidence_type": null,
+      "source_quote": "смотрятся круче"
+    },
+    {
+      "id": "n6",
+      "kind": "claim",
+      "text": "Монолит потом можно разрезать по модулям",
+      "evidence_type": null,
+      "source_quote": "монолит потом можно разрезать по модулям"
+    }
+  ],
+  "edges": [
+    {
+      "source": "n2",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n3",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n4",
+      "target": "n1",
+      "kind": "supports"
+    },
+    {
+      "source": "n5",
+      "target": "n1",
+      "kind": "attacks"
+    },
+    {
+      "source": "n6",
+      "target": "n1",
+      "kind": "supports"
+    }
+  ]
+}

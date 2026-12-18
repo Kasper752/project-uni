@@ -1,0 +1,300 @@
+{
+  "case": "08_four_day_week",
+  "rep": 2,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 9.5,
+  "variant": "main",
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 0.625,
+    "kind_accuracy": 1.0,
+    "evidence_type_accuracy": 1.0,
+    "evidence_type_pairs": 1,
+    "edge_precision": 0.42857142857142855,
+    "edge_recall": 0.75,
+    "edge_f1": 0.5454545454545454,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 0,
+    "model_nodes": 8,
+    "ref_nodes": 5,
+    "score_model": 44,
+    "score_ref": 64
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": "n2",
+    "n3": null,
+    "n4": "n3",
+    "n5": null,
+    "n6": "n4",
+    "n7": "n5",
+    "n8": null
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Попробовать четыре рабочих дня на квартал",
+        "evidence_type": null,
+        "source_quote": "предлагаю попробовать четыре рабочих дня на квартал"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Отдохнувшие люди будут работать продуктивнее",
+        "evidence_type": null,
+        "source_quote": "Люди отдохнут и будут работать продуктивнее"
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Продуктивность сохраняется при меньшем количестве рабочих дней",
+        "evidence_type": null,
+        "source_quote": "продуктивность при меньшем количестве дней держится"
+      },
+      {
+        "id": "n4",
+        "kind": "evidence",
+        "text": "В исландском эксперименте производительность не упала, у многих выросла",
+        "evidence_type": "analogy",
+        "source_quote": "в исландском эксперименте производительность не упала, а у многих выросла"
+      },
+      {
+        "id": "n5",
+        "kind": "claim",
+        "text": "Отдохнувшие сотрудники реально делают больше",
+        "evidence_type": null,
+        "source_quote": "отдохнувшие сотрудники реально делают больше, это ключевое"
+      },
+      {
+        "id": "n6",
+        "kind": "counter",
+        "text": "Поддержка клиентов должна работать пять дней",
+        "evidence_type": null,
+        "source_quote": "поддержка должна работать пять дней"
+      },
+      {
+        "id": "n7",
+        "kind": "rebuttal",
+        "text": "Поддержку можно поставить по сменам, чтобы пятница была закрыта",
+        "evidence_type": null,
+        "source_quote": "поддержку можно поставить по сменам, чтобы пятница была закрыта"
+      },
+      {
+        "id": "n8",
+        "kind": "counter",
+        "text": "Сворачиваем, если продажи упадут больше чем на 10%",
+        "evidence_type": null,
+        "source_quote": "если продажи упадут больше чем на 10% — сворачиваем"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n3",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n6",
+        "kind": "attacks"
+      },
+      {
+        "source": "n8",
+        "target": "n1",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Попробовать четыре рабочих дня на квартал",
+        "evidence_type": null,
+        "source_quote": "предлагаю попробовать четыре рабочих дня на квартал"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Отдохнувшие люди будут работать продуктивнее",
+        "evidence_type": null,
+        "source_quote": "Люди отдохнут и будут работать продуктивнее"
+      },
+      {
+        "id": "n3",
+        "kind": "claim",
+        "text": "Продуктивность сохраняется при меньшем количестве рабочих дней",
+        "evidence_type": null,
+        "source_quote": "продуктивность при меньшем количестве дней держится"
+      },
+      {
+        "id": "n4",
+        "kind": "evidence",
+        "text": "В исландском эксперименте производительность не упала, у многих выросла",
+        "evidence_type": "analogy",
+        "source_quote": "в исландском эксперименте производительность не упала, а у многих выросла"
+      },
+      {
+        "id": "n5",
+        "kind": "claim",
+        "text": "Отдохнувшие сотрудники реально делают больше",
+        "evidence_type": null,
+        "source_quote": "отдохнувшие сотрудники реально делают больше, это ключевое"
+      },
+      {
+        "id": "n6",
+        "kind": "counter",
+        "text": "Поддержка клиентов должна работать пять дней",
+        "evidence_type": null,
+        "source_quote": "поддержка должна работать пять дней"
+      },
+      {
+        "id": "n7",
+        "kind": "rebuttal",
+        "text": "Поддержку можно поставить по сменам, чтобы пятница была закрыта",
+        "evidence_type": null,
+        "source_quote": "поддержку можно поставить по сменам, чтобы пятница была закрыта"
+      },
+      {
+        "id": "n8",
+        "kind": "counter",
+        "text": "Сворачиваем, если продажи упадут больше чем на 10%",
+        "evidence_type": null,
+        "source_quote": "если продажи упадут больше чем на 10% — сворачиваем"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n3",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n6",
+        "kind": "attacks"
+      },
+      {
+        "source": "n8",
+        "target": "n1",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.0011623,
+    "judge": 0.00546
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1858,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1858,
+          "model": null,
+          "output_tokens": 1953,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 1953,
+      "output_tokens_details": {
+        "thinking_tokens": 1148
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1920,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1920,
+          "model": null,
+          "output_tokens": 162,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 162,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "prompt_sha": "f707979e"
+}

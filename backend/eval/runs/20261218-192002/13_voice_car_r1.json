@@ -1,0 +1,300 @@
+{
+  "case": "13_voice_car",
+  "rep": 1,
+  "model": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5-5",
+  "seconds": 12.5,
+  "variant": "main",
+  "prompt_sha": "d85c1e36",
+  "metrics": {
+    "node_recall": 1.0,
+    "node_precision": 0.75,
+    "kind_accuracy": 1.0,
+    "evidence_type_accuracy": 1.0,
+    "evidence_type_pairs": 2,
+    "edge_precision": 0.5714285714285714,
+    "edge_recall": 0.75,
+    "edge_f1": 0.6486486486486486,
+    "quote_verbatim": 1.0,
+    "one_thesis": true,
+    "invented_evidence": 1,
+    "model_nodes": 8,
+    "ref_nodes": 5,
+    "score_model": 76,
+    "score_ref": 55
+  },
+  "matching": {
+    "n1": "n1",
+    "n2": null,
+    "n3": "n3",
+    "n4": "n4",
+    "n5": "n2",
+    "n6": "n5",
+    "n7": null,
+    "n8": "n6"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Склоняюсь к подержанной машине с проверкой на сервисе перед покупкой",
+        "evidence_type": null,
+        "source_quote": "я склоняюсь всё-таки к подержанной но с проверкой на сервисе перед покупкой"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Подержанная машина заметно дешевле новой в нашем классе",
+        "evidence_type": null,
+        "source_quote": "подержанная ну тысяч на семь дешевле в нашем классе"
+      },
+      {
+        "id": "n3",
+        "kind": "evidence",
+        "text": "Подержанная дешевле новой примерно на семь тысяч по объявлениям",
+        "evidence_type": "data",
+        "source_quote": "тысяч на семь дешевле в нашем классе я смотрел объявления"
+      },
+      {
+        "id": "n4",
+        "kind": "evidence",
+        "text": "Новая машина теряет около двадцати процентов стоимости в первый год",
+        "evidence_type": "data",
+        "source_quote": "новая теряет процентов двадцать в первый год"
+      },
+      {
+        "id": "n5",
+        "kind": "counter",
+        "text": "Новая машина имеет трёхлетнюю гарантию и её никто не эксплуатировал",
+        "evidence_type": null,
+        "source_quote": "новая это гарантия три года и ты знаешь что с ней никто ничего не делал"
+      },
+      {
+        "id": "n6",
+        "kind": "counter",
+        "text": "Ремонты подержанной машины могут съесть почти всю разницу в цене",
+        "evidence_type": null,
+        "source_quote": "на ремонт за год спустил почти как разница в цене получилась"
+      },
+      {
+        "id": "n7",
+        "kind": "evidence",
+        "text": "У брата подержанная машина: за год на ремонт ушло почти как разница в цене",
+        "evidence_type": "anecdote",
+        "source_quote": "у брата была подержанная так он на ремонт за год спустил почти как разница в цене получилась"
+      },
+      {
+        "id": "n8",
+        "kind": "rebuttal",
+        "text": "Проверка на сервисе перед покупкой снижает риск скрытых поломок",
+        "evidence_type": null,
+        "source_quote": "но с проверкой на сервисе перед покупкой чтоб не как у брата"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n6",
+        "kind": "supports"
+      },
+      {
+        "source": "n8",
+        "target": "n6",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "raw_graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "kind": "thesis",
+        "text": "Склоняюсь к подержанной машине с проверкой на сервисе перед покупкой",
+        "evidence_type": null,
+        "source_quote": "я склоняюсь всё-таки к подержанной но с проверкой на сервисе перед покупкой"
+      },
+      {
+        "id": "n2",
+        "kind": "claim",
+        "text": "Подержанная машина заметно дешевле новой в нашем классе",
+        "evidence_type": null,
+        "source_quote": "подержанная ну тысяч на семь дешевле в нашем классе"
+      },
+      {
+        "id": "n3",
+        "kind": "evidence",
+        "text": "Подержанная дешевле новой примерно на семь тысяч по объявлениям",
+        "evidence_type": "data",
+        "source_quote": "тысяч на семь дешевле в нашем классе я смотрел объявления"
+      },
+      {
+        "id": "n4",
+        "kind": "evidence",
+        "text": "Новая машина теряет около двадцати процентов стоимости в первый год",
+        "evidence_type": "data",
+        "source_quote": "новая теряет процентов двадцать в первый год"
+      },
+      {
+        "id": "n5",
+        "kind": "counter",
+        "text": "Новая машина имеет трёхлетнюю гарантию и её никто не эксплуатировал",
+        "evidence_type": null,
+        "source_quote": "новая это гарантия три года и ты знаешь что с ней никто ничего не делал"
+      },
+      {
+        "id": "n6",
+        "kind": "counter",
+        "text": "Ремонты подержанной машины могут съесть почти всю разницу в цене",
+        "evidence_type": null,
+        "source_quote": "на ремонт за год спустил почти как разница в цене получилась"
+      },
+      {
+        "id": "n7",
+        "kind": "evidence",
+        "text": "У брата подержанная машина: за год на ремонт ушло почти как разница в цене",
+        "evidence_type": "anecdote",
+        "source_quote": "у брата была подержанная так он на ремонт за год спустил почти как разница в цене получилась"
+      },
+      {
+        "id": "n8",
+        "kind": "rebuttal",
+        "text": "Проверка на сервисе перед покупкой снижает риск скрытых поломок",
+        "evidence_type": null,
+        "source_quote": "но с проверкой на сервисе перед покупкой чтоб не как у брата"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n2",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n3",
+        "target": "n2",
+        "kind": "supports"
+      },
+      {
+        "source": "n4",
+        "target": "n1",
+        "kind": "supports"
+      },
+      {
+        "source": "n5",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n6",
+        "target": "n1",
+        "kind": "attacks"
+      },
+      {
+        "source": "n7",
+        "target": "n6",
+        "kind": "supports"
+      },
+      {
+        "source": "n8",
+        "target": "n6",
+        "kind": "attacks"
+      }
+    ]
+  },
+  "cost_usd": {
+    "extract": 0.001489,
+    "judge": 0.005712
+  },
+  "usage": {
+    "extract": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2040,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2040,
+          "model": null,
+          "output_tokens": 2570,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 2570,
+      "output_tokens_details": {
+        "thinking_tokens": 1678
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "judge": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2031,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2031,
+          "model": null,
+          "output_tokens": 165,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 165,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}
