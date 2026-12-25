@@ -4,6 +4,7 @@ The LLM only extracts structure. Scoring is done by deterministic code in scorin
 """
 
 import os
+import re
 
 import anthropic
 import pydantic
@@ -60,7 +61,7 @@ def extract_graph(text: str, client: anthropic.Anthropic | None = None) -> Argum
 
 def extract_graph_with_usage(text: str, client: anthropic.Anthropic | None = None):
     """Same as extract_graph, plus API usage summed over all attempts (the eval needs it to report cost)."""
-    client = client or anthropic.Anthropic()
+    client = client or anthropic.Anthropic(timeout=120)  # the default 10 minutes would hold a server thread
     usage = None
     for _ in range(MAX_ATTEMPTS):
         graph, attempt_usage = _extract_once(text, client)
@@ -80,6 +81,11 @@ def _lost_edges(graph: ArgumentGraph) -> bool:
     return len(graph.nodes) >= 2 and not clean_graph(graph).edges
 
 
+def _as_data(text: str) -> str:
+    """Notes must not close the <notes> block themselves and pose as instructions (prompt injection)."""
+    return re.sub(r"<\s*(/?)\s*notes\s*>", r"[\1notes]", text, flags=re.IGNORECASE)
+
+
 def _extract_once(text: str, client: anthropic.Anthropic):
     # Server-side fallback: if the main model declines, the API retries on a fallback model.
     # Haiku has no server-side fallback, so the parameter is sent only for Opus / Sonnet.
@@ -91,7 +97,7 @@ def _extract_once(text: str, client: anthropic.Anthropic):
             **fallback,
             max_tokens=16000,
             system=SYSTEM_PROMPT,
-            messages=[{"role": "user", "content": f"<notes>\n{text}\n</notes>"}],
+            messages=[{"role": "user", "content": f"<notes>\n{_as_data(text)}\n</notes>"}],
             output_format=ArgumentGraph,
         )
     except pydantic.ValidationError as e:
