@@ -117,3 +117,12 @@ button:focus-visible, textarea:focus-visible, input:focus-visible {
   .layout { grid-template-columns: 1fr; grid-template-rows: auto 70vh; height: auto; }
   .panel { border-right: none; border-bottom: 1px solid var(--border); }
 }
+
+.code {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 6px 0 12px;
+  padding: 8px;
+  font: inherit;
+}

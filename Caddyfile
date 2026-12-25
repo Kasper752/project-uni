@@ -1,0 +1,16 @@
+{
+	servers {
+		timeouts {
+			read_body 15s
+			read_header 10s
+		}
+	}
+}
+
+{$SITE_ADDRESS} {
+	encode gzip
+	request_body {
+		max_size 1MB
+	}
+	reverse_proxy app:8000
+}

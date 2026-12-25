@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { analyze, fetchDemoText, rescore } from './api'
+import { analyze, fetchConfig, fetchDemoText, rescore, type ServerConfig } from './api'
 import { GraphView } from './GraphView'
 import { EVIDENCE_LABEL, KIND_LABEL, type Analysis } from './types'
 
@@ -9,16 +9,20 @@ const MAX_TEXT = 20000 // same limit as the backend (AnalyzeRequest.text)
 export default function App() {
   const [text, setText] = useState('')
   const [demo, setDemo] = useState(true)
+  const [config, setConfig] = useState<ServerConfig>({ llm: false, code_required: false })
+  const [accessCode, setAccessCode] = useState('')
   const [analysis, setAnalysis] = useState<Analysis | null>(null)
   const [selectedId, setSelectedId] = useState<string | null>(null)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
 
   useEffect(() => {
+    // Until the server says otherwise only the demo is available; an outage is reported by the call below.
+    fetchConfig().then(setConfig).catch(() => undefined)
     fetchDemoText()
       // The user may have typed or pasted notes before the demo text arrived: never overwrite them.
       .then((demoText) => setText((current) => current || demoText))
-      .catch(() => setError('Бэкенд недоступен. Запустите его: см. README.'))
+      .catch(() => setError('Сервер недоступен. Обновите страницу позже.'))
   }, [])
 
   async function run(job: () => Promise<Analysis>) {
@@ -67,13 +71,28 @@ export default function App() {
           {tooLong && ' — слишком длинно, сократите заметки'}
         </p>
         <label className="checkbox">
-          <input type="checkbox" checked={demo} onChange={(e) => setDemo(e.target.checked)} />
-          Демо-режим (готовый граф, без запроса к LLM)
+          <input type="checkbox" checked={demo} disabled={!config.llm} onChange={(e) => setDemo(e.target.checked)} />
+          {config.llm
+            ? 'Демо-режим (готовый граф, без запроса к LLM)'
+            : 'Демо-режим: показывается готовый пример, ваш текст не анализируется'}
         </label>
+        {!demo && config.code_required && (
+          <label className="label">
+            Код доступа
+            <input
+              type="password"
+              className="code"
+              value={accessCode}
+              maxLength={200}
+              autoComplete="off"
+              onChange={(e) => setAccessCode(e.target.value)}
+            />
+          </label>
+        )}
         <button
           type="button"
-          disabled={loading || !text.trim() || tooLong}
-          onClick={() => run(() => analyze(text, demo))}
+          disabled={loading || !text.trim() || tooLong || (!demo && config.code_required && !accessCode)}
+          onClick={() => run(() => analyze(text, demo, accessCode))}
         >
           {loading ? 'Анализ…' : 'Построить карту'}
         </button>
