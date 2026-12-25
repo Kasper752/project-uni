@@ -28,7 +28,7 @@
   - `app/scoring.py` — метрика (`score_graph`), слабые места (`find_issues`), чистка графа (`clean_graph`)
   - `app/demo.py` — фиксированный граф для демо без LLM
   - `app/main.py` — `/api/analyze`, `/api/score`, `/api/demo-text`, `/api/health`
-  - `tests/` — pytest (71 тест: метрика, циклы и независимость от порядка, мусорные связи, API, ретрай, битые ответы модели через MockTransport, лимиты, эталоны и метрики eval)
+  - `tests/` — pytest (91 тест: метрика, циклы и независимость от порядка, мусорные связи, API, ретрай, битые ответы модели через MockTransport, лимиты, эталоны и метрики eval)
   - `samples/*.txt` — 3 придуманных примера заметок; `scripts/run_samples.py` прогоняет их через LLM
 - `frontend/` — Vite + React + TypeScript, `@xyflow/react` (граф) + `@dagrejs/dagre` (раскладка)
   - `src/App.tsx` (панель), `src/GraphView.tsx` (граф), `src/api.ts`, `src/types.ts` (зеркало models.py)
