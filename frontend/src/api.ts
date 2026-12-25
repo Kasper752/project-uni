@@ -21,8 +21,19 @@ async function post<T>(url: string, body: unknown): Promise<T> {
   return res.json() as Promise<T>
 }
 
-export const analyze = (text: string, demo: boolean) =>
-  post<Analysis>('/api/analyze', { text, demo })
+export const analyze = (text: string, demo: boolean, accessCode: string) =>
+  post<Analysis>('/api/analyze', { text, demo, access_code: demo ? null : accessCode || null })
+
+export interface ServerConfig {
+  llm: boolean
+  code_required: boolean
+}
+
+export async function fetchConfig(): Promise<ServerConfig> {
+  const res = await fetch('/api/config')
+  if (!res.ok) throw new Error('Бэкенд недоступен')
+  return (await res.json()) as ServerConfig
+}
 
 export const rescore = (graph: ArgumentGraph) => post<Analysis>('/api/score', graph)
 
